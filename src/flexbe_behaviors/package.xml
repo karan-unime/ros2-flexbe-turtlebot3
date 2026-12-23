@@ -5,7 +5,7 @@
   <version>0.0.0</version>
 
   <description>
-    FlexBE behaviors and custom states for TurtleBot3 Gazebo navigation
+    Custom FlexBE states for TurtleBot3
   </description>
 
   <maintainer email="kamitrathod01@gmail.com">karan</maintainer>
@@ -24,11 +24,7 @@
 
   <export>
     <build_type>ament_python</build_type>
-
-    <!-- show in Load Behavior -->
     <flexbe_behaviors />
-
-    <!-- show in Add State -->
     <flexbe_states />
   </export>
 

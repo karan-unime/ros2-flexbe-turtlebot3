@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<behavior name="SquarePatrol" file="square_patrol_behavior_sm">
+  <executable package_path="flexbe_behaviors.square_patrol_behavior_sm"
+            class="SquarePatrolBehaviorSM" />
+  <tagstring>turtlebot3,square,patrol,hfsm</tagstring>
+  <author>karan</author>
+  <date>2026</date>
+  <description>
+    Square patrol behavior using custom FlexBE states.
+    Demonstrates supervisory control and collaborative autonomy.
+  </description>
+</behavior>

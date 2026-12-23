@@ -20,7 +20,9 @@ class TurnLeftState(EventState):
         )
 
         self._duration = duration
-        self._elapsed = 0.0
+        self._start_time = None
+        self._pause_time = None
+        self._finished = False
 
         self._pub = ProxyPublisher({
             '/cmd_vel': Twist
@@ -32,13 +34,18 @@ class TurnLeftState(EventState):
             f'TurnLeft: {self._duration}s'
         )
 
-        self._elapsed = 0.0
+        self._start_time = self._node.get_clock().now()
+        self._finished = False
 
     def execute(self, userdata):
 
-        self._elapsed += 0.1
+        elapsed = self._node.get_clock().now() - self._start_time
 
-        if self._elapsed >= self._duration:
+        if self._finished or elapsed.nanoseconds * 1e-9 >= self._duration:
+            # Stop now: on_exit only runs once the operator has approved the transition.
+            if not self._finished:
+                self._pub.publish('/cmd_vel', Twist())
+                self._finished = True
             return 'done'
 
         msg = Twist()
@@ -55,3 +62,13 @@ class TurnLeftState(EventState):
     def on_stop(self):
 
         self._pub.publish('/cmd_vel', Twist())
+
+    def on_pause(self):
+
+        self._pub.publish('/cmd_vel', Twist())
+        self._pause_time = self._node.get_clock().now()
+
+    def on_resume(self, userdata):
+
+        # Do not count the paused time as driving time.
+        self._start_time += self._node.get_clock().now() - self._pause_time

@@ -1,0 +1,32 @@
+Terminal 1 — Gazebo
+
+
+cd ~/turtlebot3_ws
+source install/setup.bash
+export TURTLEBOT3_MODEL=burger
+ros2 launch turtlebot3_gazebo mission_world.launch.py
+
+
+Terminal 2 — FlexBE
+
+
+
+cd ~/turtlebot3_ws
+source install/setup.bash
+ros2 launch flexbe_webui flexbe_full.launch.py
+
+Then open:
+
+http://localhost:8000
+
+
+
+
+Terminal 3 — Rebuild (after code changes)
+
+
+cd ~/turtlebot3_ws
+colcon build \
+  --packages-select my_supervisor_project_flexbe_states my_supervisor_project_flexbe_behaviors \
+  --symlink-install
+source install/setup.bash
