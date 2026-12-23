@@ -1,0 +1,2146 @@
+[
+ {
+  "algorithm": "q_learning",
+  "seed": 0,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveSouth",
+   "0,1": "MoveNorth",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveEast",
+   "0,5": "MoveSouth",
+   "0,6": "MoveEast",
+   "0,7": "MoveSouth",
+   "0,8": "MoveEast",
+   "0,9": "MoveEast",
+   "0,10": "MoveEast",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveEast",
+   "1,2": "MoveSouth",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveSouth",
+   "1,7": "MoveEast",
+   "1,8": "MoveSouth",
+   "1,9": "MoveEast",
+   "1,10": "MoveSouth",
+   "1,11": "MoveSouth",
+   "2,0": "MoveEast",
+   "2,1": "MoveEast",
+   "2,2": "MoveEast",
+   "2,3": "MoveEast",
+   "2,4": "MoveEast",
+   "2,5": "MoveEast",
+   "2,6": "MoveEast",
+   "2,7": "MoveEast",
+   "2,8": "MoveEast",
+   "2,9": "MoveEast",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "q_learning",
+  "seed": 1,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveNorth",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveWest",
+   "0,4": "MoveNorth",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveNorth",
+   "0,9": "MoveEast",
+   "0,10": "MoveEast",
+   "0,11": "MoveSouth",
+   "1,0": "MoveSouth",
+   "1,1": "MoveEast",
+   "1,2": "MoveEast",
+   "1,3": "MoveSouth",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveSouth",
+   "1,9": "MoveSouth",
+   "1,10": "MoveSouth",
+   "1,11": "MoveSouth",
+   "2,0": "MoveEast",
+   "2,1": "MoveEast",
+   "2,2": "MoveEast",
+   "2,3": "MoveEast",
+   "2,4": "MoveEast",
+   "2,5": "MoveEast",
+   "2,6": "MoveEast",
+   "2,7": "MoveEast",
+   "2,8": "MoveEast",
+   "2,9": "MoveEast",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "q_learning",
+  "seed": 2,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveSouth",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveNorth",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveSouth",
+   "0,9": "MoveSouth",
+   "0,10": "MoveEast",
+   "0,11": "MoveSouth",
+   "1,0": "MoveSouth",
+   "1,1": "MoveSouth",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveEast",
+   "1,7": "MoveSouth",
+   "1,8": "MoveEast",
+   "1,9": "MoveSouth",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveEast",
+   "2,1": "MoveEast",
+   "2,2": "MoveEast",
+   "2,3": "MoveEast",
+   "2,4": "MoveEast",
+   "2,5": "MoveEast",
+   "2,6": "MoveEast",
+   "2,7": "MoveEast",
+   "2,8": "MoveEast",
+   "2,9": "MoveEast",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "q_learning",
+  "seed": 3,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveNorth",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveSouth",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveSouth",
+   "0,8": "MoveEast",
+   "0,9": "MoveNorth",
+   "0,10": "MoveEast",
+   "0,11": "MoveSouth",
+   "1,0": "MoveSouth",
+   "1,1": "MoveSouth",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveSouth",
+   "1,6": "MoveEast",
+   "1,7": "MoveSouth",
+   "1,8": "MoveEast",
+   "1,9": "MoveEast",
+   "1,10": "MoveSouth",
+   "1,11": "MoveSouth",
+   "2,0": "MoveEast",
+   "2,1": "MoveEast",
+   "2,2": "MoveEast",
+   "2,3": "MoveEast",
+   "2,4": "MoveEast",
+   "2,5": "MoveEast",
+   "2,6": "MoveEast",
+   "2,7": "MoveEast",
+   "2,8": "MoveEast",
+   "2,9": "MoveEast",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "q_learning",
+  "seed": 4,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveSouth",
+   "0,7": "MoveEast",
+   "0,8": "MoveSouth",
+   "0,9": "MoveEast",
+   "0,10": "MoveSouth",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveEast",
+   "1,2": "MoveSouth",
+   "1,3": "MoveEast",
+   "1,4": "MoveSouth",
+   "1,5": "MoveSouth",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveSouth",
+   "1,9": "MoveEast",
+   "1,10": "MoveSouth",
+   "1,11": "MoveSouth",
+   "2,0": "MoveEast",
+   "2,1": "MoveEast",
+   "2,2": "MoveEast",
+   "2,3": "MoveEast",
+   "2,4": "MoveEast",
+   "2,5": "MoveEast",
+   "2,6": "MoveEast",
+   "2,7": "MoveEast",
+   "2,8": "MoveEast",
+   "2,9": "MoveEast",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "q_learning",
+  "seed": 5,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveNorth",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveNorth",
+   "0,5": "MoveEast",
+   "0,6": "MoveNorth",
+   "0,7": "MoveNorth",
+   "0,8": "MoveSouth",
+   "0,9": "MoveSouth",
+   "0,10": "MoveSouth",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveEast",
+   "1,2": "MoveSouth",
+   "1,3": "MoveSouth",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveSouth",
+   "1,7": "MoveEast",
+   "1,8": "MoveEast",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveEast",
+   "2,1": "MoveEast",
+   "2,2": "MoveEast",
+   "2,3": "MoveEast",
+   "2,4": "MoveEast",
+   "2,5": "MoveEast",
+   "2,6": "MoveEast",
+   "2,7": "MoveEast",
+   "2,8": "MoveEast",
+   "2,9": "MoveEast",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "q_learning",
+  "seed": 6,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveNorth",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveEast",
+   "0,9": "MoveEast",
+   "0,10": "MoveEast",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveSouth",
+   "1,2": "MoveSouth",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveSouth",
+   "1,6": "MoveEast",
+   "1,7": "MoveSouth",
+   "1,8": "MoveEast",
+   "1,9": "MoveSouth",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveEast",
+   "2,1": "MoveEast",
+   "2,2": "MoveEast",
+   "2,3": "MoveEast",
+   "2,4": "MoveEast",
+   "2,5": "MoveEast",
+   "2,6": "MoveEast",
+   "2,7": "MoveEast",
+   "2,8": "MoveEast",
+   "2,9": "MoveEast",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "q_learning",
+  "seed": 7,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveWest",
+   "0,2": "MoveEast",
+   "0,3": "MoveNorth",
+   "0,4": "MoveNorth",
+   "0,5": "MoveEast",
+   "0,6": "MoveSouth",
+   "0,7": "MoveEast",
+   "0,8": "MoveSouth",
+   "0,9": "MoveEast",
+   "0,10": "MoveEast",
+   "0,11": "MoveSouth",
+   "1,0": "MoveSouth",
+   "1,1": "MoveEast",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveSouth",
+   "1,5": "MoveSouth",
+   "1,6": "MoveSouth",
+   "1,7": "MoveEast",
+   "1,8": "MoveSouth",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveEast",
+   "2,1": "MoveEast",
+   "2,2": "MoveEast",
+   "2,3": "MoveEast",
+   "2,4": "MoveEast",
+   "2,5": "MoveEast",
+   "2,6": "MoveEast",
+   "2,7": "MoveEast",
+   "2,8": "MoveEast",
+   "2,9": "MoveEast",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "q_learning",
+  "seed": 8,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveNorth",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveSouth",
+   "0,5": "MoveEast",
+   "0,6": "MoveSouth",
+   "0,7": "MoveNorth",
+   "0,8": "MoveSouth",
+   "0,9": "MoveSouth",
+   "0,10": "MoveSouth",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveEast",
+   "1,2": "MoveSouth",
+   "1,3": "MoveEast",
+   "1,4": "MoveSouth",
+   "1,5": "MoveSouth",
+   "1,6": "MoveEast",
+   "1,7": "MoveSouth",
+   "1,8": "MoveSouth",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveEast",
+   "2,1": "MoveEast",
+   "2,2": "MoveEast",
+   "2,3": "MoveEast",
+   "2,4": "MoveEast",
+   "2,5": "MoveEast",
+   "2,6": "MoveEast",
+   "2,7": "MoveEast",
+   "2,8": "MoveEast",
+   "2,9": "MoveEast",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "q_learning",
+  "seed": 9,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveNorth",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveNorth",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveEast",
+   "0,9": "MoveEast",
+   "0,10": "MoveSouth",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveEast",
+   "1,2": "MoveEast",
+   "1,3": "MoveSouth",
+   "1,4": "MoveEast",
+   "1,5": "MoveSouth",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveEast",
+   "1,9": "MoveSouth",
+   "1,10": "MoveSouth",
+   "1,11": "MoveSouth",
+   "2,0": "MoveEast",
+   "2,1": "MoveEast",
+   "2,2": "MoveEast",
+   "2,3": "MoveEast",
+   "2,4": "MoveEast",
+   "2,5": "MoveEast",
+   "2,6": "MoveEast",
+   "2,7": "MoveEast",
+   "2,8": "MoveEast",
+   "2,9": "MoveEast",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "sarsa",
+  "seed": 0,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    0,
+    6
+   ],
+   [
+    0,
+    7
+   ],
+   [
+    0,
+    8
+   ],
+   [
+    0,
+    9
+   ],
+   [
+    0,
+    10
+   ],
+   [
+    0,
+    11
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveEast",
+   "0,9": "MoveEast",
+   "0,10": "MoveEast",
+   "0,11": "MoveSouth",
+   "1,0": "MoveNorth",
+   "1,1": "MoveEast",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveEast",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveNorth",
+   "2,1": "MoveNorth",
+   "2,2": "MoveNorth",
+   "2,3": "MoveNorth",
+   "2,4": "MoveNorth",
+   "2,5": "MoveNorth",
+   "2,6": "MoveNorth",
+   "2,7": "MoveNorth",
+   "2,8": "MoveEast",
+   "2,9": "MoveNorth",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "sarsa",
+  "seed": 1,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    1,
+    9
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveEast",
+   "0,9": "MoveEast",
+   "0,10": "MoveEast",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveEast",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveEast",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveNorth",
+   "2,1": "MoveNorth",
+   "2,2": "MoveNorth",
+   "2,3": "MoveEast",
+   "2,4": "MoveNorth",
+   "2,5": "MoveNorth",
+   "2,6": "MoveEast",
+   "2,7": "MoveNorth",
+   "2,8": "MoveNorth",
+   "2,9": "MoveNorth",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "sarsa",
+  "seed": 2,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    1,
+    9
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveEast",
+   "0,9": "MoveEast",
+   "0,10": "MoveEast",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveEast",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveEast",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveNorth",
+   "2,1": "MoveNorth",
+   "2,2": "MoveNorth",
+   "2,3": "MoveNorth",
+   "2,4": "MoveNorth",
+   "2,5": "MoveEast",
+   "2,6": "MoveNorth",
+   "2,7": "MoveNorth",
+   "2,8": "MoveNorth",
+   "2,9": "MoveNorth",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "sarsa",
+  "seed": 3,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    1,
+    9
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveEast",
+   "0,9": "MoveSouth",
+   "0,10": "MoveSouth",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveEast",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveEast",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveNorth",
+   "2,1": "MoveNorth",
+   "2,2": "MoveNorth",
+   "2,3": "MoveNorth",
+   "2,4": "MoveEast",
+   "2,5": "MoveNorth",
+   "2,6": "MoveNorth",
+   "2,7": "MoveNorth",
+   "2,8": "MoveEast",
+   "2,9": "MoveNorth",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "sarsa",
+  "seed": 4,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    1,
+    9
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveEast",
+   "0,9": "MoveEast",
+   "0,10": "MoveSouth",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveEast",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveEast",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveNorth",
+   "2,1": "MoveNorth",
+   "2,2": "MoveNorth",
+   "2,3": "MoveNorth",
+   "2,4": "MoveEast",
+   "2,5": "MoveNorth",
+   "2,6": "MoveNorth",
+   "2,7": "MoveNorth",
+   "2,8": "MoveNorth",
+   "2,9": "MoveNorth",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "sarsa",
+  "seed": 5,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    0,
+    6
+   ],
+   [
+    0,
+    7
+   ],
+   [
+    0,
+    8
+   ],
+   [
+    0,
+    9
+   ],
+   [
+    0,
+    10
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveEast",
+   "0,9": "MoveEast",
+   "0,10": "MoveSouth",
+   "0,11": "MoveSouth",
+   "1,0": "MoveNorth",
+   "1,1": "MoveEast",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveEast",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveNorth",
+   "2,1": "MoveNorth",
+   "2,2": "MoveNorth",
+   "2,3": "MoveEast",
+   "2,4": "MoveNorth",
+   "2,5": "MoveEast",
+   "2,6": "MoveNorth",
+   "2,7": "MoveNorth",
+   "2,8": "MoveNorth",
+   "2,9": "MoveNorth",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "sarsa",
+  "seed": 6,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    0,
+    6
+   ],
+   [
+    0,
+    7
+   ],
+   [
+    0,
+    8
+   ],
+   [
+    0,
+    9
+   ],
+   [
+    0,
+    10
+   ],
+   [
+    0,
+    11
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveEast",
+   "0,9": "MoveEast",
+   "0,10": "MoveEast",
+   "0,11": "MoveSouth",
+   "1,0": "MoveNorth",
+   "1,1": "MoveNorth",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveEast",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveNorth",
+   "2,1": "MoveNorth",
+   "2,2": "MoveWest",
+   "2,3": "MoveNorth",
+   "2,4": "MoveWest",
+   "2,5": "MoveNorth",
+   "2,6": "MoveNorth",
+   "2,7": "MoveNorth",
+   "2,8": "MoveNorth",
+   "2,9": "MoveNorth",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "sarsa",
+  "seed": 7,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    1,
+    9
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveSouth",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveEast",
+   "0,9": "MoveSouth",
+   "0,10": "MoveEast",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveEast",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveEast",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveNorth",
+   "2,1": "MoveEast",
+   "2,2": "MoveEast",
+   "2,3": "MoveNorth",
+   "2,4": "MoveNorth",
+   "2,5": "MoveNorth",
+   "2,6": "MoveNorth",
+   "2,7": "MoveNorth",
+   "2,8": "MoveNorth",
+   "2,9": "MoveNorth",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "sarsa",
+  "seed": 8,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    1,
+    9
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveEast",
+   "0,9": "MoveEast",
+   "0,10": "MoveSouth",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveEast",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveEast",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveNorth",
+   "2,1": "MoveNorth",
+   "2,2": "MoveNorth",
+   "2,3": "MoveNorth",
+   "2,4": "MoveNorth",
+   "2,5": "MoveNorth",
+   "2,6": "MoveNorth",
+   "2,7": "MoveEast",
+   "2,8": "MoveEast",
+   "2,9": "MoveNorth",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ },
+ {
+  "algorithm": "sarsa",
+  "seed": 9,
+  "route": [
+   [
+    3,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    1,
+    9
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    2,
+    11
+   ],
+   [
+    3,
+    11
+   ]
+  ],
+  "reaches_goal": true,
+  "greedy_actions": {
+   "0,0": "MoveEast",
+   "0,1": "MoveEast",
+   "0,2": "MoveEast",
+   "0,3": "MoveEast",
+   "0,4": "MoveEast",
+   "0,5": "MoveEast",
+   "0,6": "MoveEast",
+   "0,7": "MoveEast",
+   "0,8": "MoveEast",
+   "0,9": "MoveEast",
+   "0,10": "MoveEast",
+   "0,11": "MoveSouth",
+   "1,0": "MoveEast",
+   "1,1": "MoveEast",
+   "1,2": "MoveEast",
+   "1,3": "MoveEast",
+   "1,4": "MoveEast",
+   "1,5": "MoveEast",
+   "1,6": "MoveEast",
+   "1,7": "MoveEast",
+   "1,8": "MoveEast",
+   "1,9": "MoveEast",
+   "1,10": "MoveEast",
+   "1,11": "MoveSouth",
+   "2,0": "MoveNorth",
+   "2,1": "MoveNorth",
+   "2,2": "MoveNorth",
+   "2,3": "MoveEast",
+   "2,4": "MoveNorth",
+   "2,5": "MoveNorth",
+   "2,6": "MoveEast",
+   "2,7": "MoveNorth",
+   "2,8": "MoveNorth",
+   "2,9": "MoveNorth",
+   "2,10": "MoveEast",
+   "2,11": "MoveSouth",
+   "3,0": "MoveNorth"
+  }
+ }
+]

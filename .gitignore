@@ -7,3 +7,8 @@ src/flexbe_webui/
 
 __pycache__/
 *.pyc
+
+# Large trace files; process_mining/rl_traces.py creates them again exactly
+process_mining/data/traces_early.csv
+process_mining/data/traces_trained.csv
+process_mining/data/training.csv
