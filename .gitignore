@@ -12,3 +12,6 @@ __pycache__/
 process_mining/data/traces_early.csv
 process_mining/data/traces_trained.csv
 process_mining/data/training.csv
+
+# Event logs; process_mining/mine_rl.py creates them again
+process_mining/data/logs/

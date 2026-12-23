@@ -1,0 +1,175 @@
+rule,template,a,b,coverage,confidence,heldout_coverage,heldout_confidence,heldout_ok,seeds_ok,random_coverage,random_confidence,origin,implied_by
+End(MoveSouth_AboveGoal),End,MoveSouth_AboveGoal,,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+Existence(MoveNorth_Start),Existence,MoveNorth_Start,,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+Existence(MoveNorth_HazardEdge),Existence,MoveNorth_HazardEdge,,1.0000,0.9614,1.0000,0.9700,1,10,1.0000,0.9980,random,
+Existence(MoveEast_HazardEdge),Existence,MoveEast_HazardEdge,,1.0000,0.9657,1.0000,0.9600,1,10,1.0000,0.9980,random,
+Existence(MoveSouth_AboveGoal),Existence,MoveSouth_AboveGoal,,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,End(MoveSouth_AboveGoal)
+Existence(MoveNorth_MiddleRow),Existence,MoveNorth_MiddleRow,,1.0000,0.9786,1.0000,0.9667,1,10,1.0000,1.0000,random,
+Existence(MoveEast_MiddleRow),Existence,MoveEast_MiddleRow,,1.0000,0.9729,1.0000,0.9767,1,10,1.0000,1.0000,random,
+Existence(MoveSouth_MiddleRow),Existence,MoveSouth_MiddleRow,,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,random,
+Existence(MoveWest_MiddleRow),Existence,MoveWest_MiddleRow,,1.0000,0.9029,1.0000,0.8733,0,6,1.0000,0.9980,random,
+Existence(MoveNorth_TopRow),Existence,MoveNorth_TopRow,,1.0000,0.9129,1.0000,0.9167,1,8,1.0000,1.0000,random,
+Existence(MoveEast_TopRow),Existence,MoveEast_TopRow,,1.0000,0.9229,1.0000,0.9000,1,8,1.0000,1.0000,random,
+Existence(MoveSouth_TopRow),Existence,MoveSouth_TopRow,,1.0000,0.9786,1.0000,0.9667,1,10,1.0000,1.0000,random,
+Exactly1(MoveSouth_AboveGoal),Exactly1,MoveSouth_AboveGoal,,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"Response(MoveNorth_Start, MoveNorth_HazardEdge)",Response,MoveNorth_Start,MoveNorth_HazardEdge,1.0000,0.9443,1.0000,0.9500,1,10,1.0000,0.8960,learned,
+"Response(MoveNorth_Start, MoveEast_HazardEdge)",Response,MoveNorth_Start,MoveEast_HazardEdge,1.0000,0.9586,1.0000,0.9500,1,10,1.0000,0.8320,learned,
+"Response(MoveNorth_Start, MoveSouth_AboveGoal)",Response,MoveNorth_Start,MoveSouth_AboveGoal,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveNorth_Start, MoveNorth_MiddleRow)",Response,MoveNorth_Start,MoveNorth_MiddleRow,1.0000,0.9686,1.0000,0.9600,1,10,1.0000,0.9980,random,
+"Response(MoveNorth_Start, MoveEast_MiddleRow)",Response,MoveNorth_Start,MoveEast_MiddleRow,1.0000,0.9700,1.0000,0.9700,1,10,1.0000,0.9940,random,
+"Response(MoveNorth_Start, MoveSouth_MiddleRow)",Response,MoveNorth_Start,MoveSouth_MiddleRow,1.0000,0.9986,1.0000,0.9967,1,10,1.0000,1.0000,random,
+"Response(MoveNorth_Start, MoveEast_TopRow)",Response,MoveNorth_Start,MoveEast_TopRow,1.0000,0.9114,1.0000,0.8900,0,5,1.0000,0.9780,random,
+"Response(MoveNorth_Start, MoveSouth_TopRow)",Response,MoveNorth_Start,MoveSouth_TopRow,1.0000,0.9686,1.0000,0.9600,1,10,1.0000,0.9980,random,
+"Response(MoveSouth_Start, MoveNorth_Start)",Response,MoveSouth_Start,MoveNorth_Start,0.5986,1.0000,0.5033,1.0000,1,10,1.0000,1.0000,map,"AlternateResponse(MoveSouth_Start, MoveNorth_Start)"
+"Response(MoveSouth_Start, MoveNorth_HazardEdge)",Response,MoveSouth_Start,MoveNorth_HazardEdge,0.5986,0.9547,0.5033,0.9669,1,10,1.0000,0.9100,random,
+"Response(MoveSouth_Start, MoveEast_HazardEdge)",Response,MoveSouth_Start,MoveEast_HazardEdge,0.5986,0.9737,0.5033,0.9603,1,10,1.0000,0.8600,learned,
+"Response(MoveSouth_Start, MoveSouth_AboveGoal)",Response,MoveSouth_Start,MoveSouth_AboveGoal,0.5986,1.0000,0.5033,1.0000,1,10,1.0000,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveSouth_Start, MoveNorth_MiddleRow)",Response,MoveSouth_Start,MoveNorth_MiddleRow,0.5986,0.9761,0.5033,0.9603,1,10,1.0000,0.9980,random,
+"Response(MoveSouth_Start, MoveEast_MiddleRow)",Response,MoveSouth_Start,MoveEast_MiddleRow,0.5986,0.9857,0.5033,0.9868,1,10,1.0000,0.9980,random,
+"Response(MoveSouth_Start, MoveSouth_MiddleRow)",Response,MoveSouth_Start,MoveSouth_MiddleRow,0.5986,1.0000,0.5033,1.0000,1,10,1.0000,1.0000,random,
+"Response(MoveSouth_Start, MoveNorth_TopRow)",Response,MoveSouth_Start,MoveNorth_TopRow,0.5986,0.9189,0.5033,0.9404,1,7,1.0000,0.9680,random,
+"Response(MoveSouth_Start, MoveEast_TopRow)",Response,MoveSouth_Start,MoveEast_TopRow,0.5986,0.9379,0.5033,0.9205,1,9,1.0000,0.9800,random,
+"Response(MoveSouth_Start, MoveSouth_TopRow)",Response,MoveSouth_Start,MoveSouth_TopRow,0.5986,0.9761,0.5033,0.9603,1,10,1.0000,0.9980,random,
+"Response(MoveWest_Start, MoveNorth_Start)",Response,MoveWest_Start,MoveNorth_Start,0.5800,1.0000,0.5667,1.0000,1,10,1.0000,1.0000,map,"AlternateResponse(MoveWest_Start, MoveNorth_Start)"
+"Response(MoveWest_Start, MoveNorth_HazardEdge)",Response,MoveWest_Start,MoveNorth_HazardEdge,0.5800,0.9507,0.5667,0.9706,1,9,1.0000,0.9120,random,
+"Response(MoveWest_Start, MoveEast_HazardEdge)",Response,MoveWest_Start,MoveEast_HazardEdge,0.5800,0.9680,0.5667,0.9588,1,10,1.0000,0.8680,learned,
+"Response(MoveWest_Start, MoveSouth_AboveGoal)",Response,MoveWest_Start,MoveSouth_AboveGoal,0.5800,1.0000,0.5667,1.0000,1,10,1.0000,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveWest_Start, MoveNorth_MiddleRow)",Response,MoveWest_Start,MoveNorth_MiddleRow,0.5800,0.9729,0.5667,0.9588,1,10,1.0000,0.9980,random,
+"Response(MoveWest_Start, MoveEast_MiddleRow)",Response,MoveWest_Start,MoveEast_MiddleRow,0.5800,0.9778,0.5667,0.9882,1,10,1.0000,0.9940,random,
+"Response(MoveWest_Start, MoveSouth_MiddleRow)",Response,MoveWest_Start,MoveSouth_MiddleRow,0.5800,1.0000,0.5667,0.9941,1,10,1.0000,1.0000,random,
+"Response(MoveWest_Start, MoveNorth_TopRow)",Response,MoveWest_Start,MoveNorth_TopRow,0.5800,0.9064,0.5667,0.8941,0,6,1.0000,0.9680,random,
+"Response(MoveWest_Start, MoveEast_TopRow)",Response,MoveWest_Start,MoveEast_TopRow,0.5800,0.9236,0.5667,0.8765,0,6,1.0000,0.9800,random,
+"Response(MoveWest_Start, MoveSouth_TopRow)",Response,MoveWest_Start,MoveSouth_TopRow,0.5800,0.9729,0.5667,0.9588,1,10,1.0000,0.9980,random,
+"Response(MoveNorth_AboveStart, MoveNorth_HazardEdge)",Response,MoveNorth_AboveStart,MoveNorth_HazardEdge,0.7700,0.9202,0.7233,0.9263,1,8,0.9980,0.8918,learned,
+"Response(MoveNorth_AboveStart, MoveEast_HazardEdge)",Response,MoveNorth_AboveStart,MoveEast_HazardEdge,0.7700,0.9518,0.7233,0.9539,1,9,0.9980,0.8457,learned,
+"Response(MoveNorth_AboveStart, MoveSouth_AboveGoal)",Response,MoveNorth_AboveStart,MoveSouth_AboveGoal,0.7700,1.0000,0.7233,1.0000,1,10,0.9980,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveNorth_AboveStart, MoveNorth_MiddleRow)",Response,MoveNorth_AboveStart,MoveNorth_MiddleRow,0.7700,0.9759,0.7233,0.9816,1,10,0.9980,0.9980,random,
+"Response(MoveNorth_AboveStart, MoveEast_MiddleRow)",Response,MoveNorth_AboveStart,MoveEast_MiddleRow,0.7700,0.9814,0.7233,0.9770,1,10,0.9980,0.9940,random,
+"Response(MoveNorth_AboveStart, MoveSouth_MiddleRow)",Response,MoveNorth_AboveStart,MoveSouth_MiddleRow,0.7700,1.0000,0.7233,1.0000,1,10,0.9980,1.0000,map,"AlternateResponse(MoveNorth_AboveStart, MoveSouth_MiddleRow)"
+"Response(MoveNorth_AboveStart, MoveNorth_TopRow)",Response,MoveNorth_AboveStart,MoveNorth_TopRow,0.7700,0.9147,0.7233,0.9309,1,7,0.9980,0.9699,random,
+"Response(MoveNorth_AboveStart, MoveEast_TopRow)",Response,MoveNorth_AboveStart,MoveEast_TopRow,0.7700,0.9332,0.7233,0.9263,1,7,0.9980,0.9800,random,
+"Response(MoveNorth_AboveStart, MoveSouth_TopRow)",Response,MoveNorth_AboveStart,MoveSouth_TopRow,0.7700,0.9759,0.7233,0.9816,1,10,0.9980,0.9980,random,
+"Response(MoveEast_AboveStart, MoveNorth_HazardEdge)",Response,MoveEast_AboveStart,MoveNorth_HazardEdge,0.8229,0.9774,0.8167,0.9755,1,10,1.0000,0.9280,random,
+"Response(MoveEast_AboveStart, MoveEast_HazardEdge)",Response,MoveEast_AboveStart,MoveEast_HazardEdge,0.8229,0.9826,0.8167,0.9714,1,10,1.0000,0.8720,learned,
+"Response(MoveEast_AboveStart, MoveSouth_AboveGoal)",Response,MoveEast_AboveStart,MoveSouth_AboveGoal,0.8229,1.0000,0.8167,1.0000,1,10,1.0000,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveEast_AboveStart, MoveNorth_MiddleRow)",Response,MoveEast_AboveStart,MoveNorth_MiddleRow,0.8229,0.9601,0.8167,0.9469,1,10,1.0000,0.9960,random,
+"Response(MoveEast_AboveStart, MoveEast_MiddleRow)",Response,MoveEast_AboveStart,MoveEast_MiddleRow,0.8229,0.9635,0.8167,0.9673,1,10,1.0000,0.9940,random,
+"Response(MoveEast_AboveStart, MoveSouth_MiddleRow)",Response,MoveEast_AboveStart,MoveSouth_MiddleRow,0.8229,0.9965,0.8167,0.9959,1,10,1.0000,1.0000,random,"AlternateResponse(MoveEast_AboveStart, MoveSouth_MiddleRow)"
+"Response(MoveEast_AboveStart, MoveEast_TopRow)",Response,MoveEast_AboveStart,MoveEast_TopRow,0.8229,0.9028,0.8167,0.8776,0,4,1.0000,0.9860,random,
+"Response(MoveEast_AboveStart, MoveSouth_TopRow)",Response,MoveEast_AboveStart,MoveSouth_TopRow,0.8229,0.9601,0.8167,0.9469,1,10,1.0000,0.9960,random,
+"Response(MoveWest_AboveStart, MoveNorth_HazardEdge)",Response,MoveWest_AboveStart,MoveNorth_HazardEdge,0.5714,0.9525,0.5033,0.9735,1,9,0.9960,0.9257,random,
+"Response(MoveWest_AboveStart, MoveEast_HazardEdge)",Response,MoveWest_AboveStart,MoveEast_HazardEdge,0.5714,0.9775,0.5033,0.9735,1,9,0.9960,0.8835,learned,
+"Response(MoveWest_AboveStart, MoveSouth_AboveGoal)",Response,MoveWest_AboveStart,MoveSouth_AboveGoal,0.5714,1.0000,0.5033,1.0000,1,9,0.9960,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveWest_AboveStart, MoveNorth_MiddleRow)",Response,MoveWest_AboveStart,MoveNorth_MiddleRow,0.5714,0.9725,0.5033,0.9868,1,9,0.9960,0.9980,random,
+"Response(MoveWest_AboveStart, MoveEast_MiddleRow)",Response,MoveWest_AboveStart,MoveEast_MiddleRow,0.5714,0.9900,0.5033,0.9934,1,9,0.9960,0.9960,random,
+"Response(MoveWest_AboveStart, MoveSouth_MiddleRow)",Response,MoveWest_AboveStart,MoveSouth_MiddleRow,0.5714,0.9975,0.5033,1.0000,1,9,0.9960,1.0000,random,"AlternateResponse(MoveWest_AboveStart, MoveSouth_MiddleRow)"
+"Response(MoveWest_AboveStart, MoveNorth_TopRow)",Response,MoveWest_AboveStart,MoveNorth_TopRow,0.5714,0.9225,0.5033,0.9404,1,6,0.9960,0.9699,random,
+"Response(MoveWest_AboveStart, MoveEast_TopRow)",Response,MoveWest_AboveStart,MoveEast_TopRow,0.5714,0.9400,0.5033,0.9338,1,8,0.9960,0.9819,random,
+"Response(MoveWest_AboveStart, MoveSouth_TopRow)",Response,MoveWest_AboveStart,MoveSouth_TopRow,0.5714,0.9725,0.5033,0.9868,1,9,0.9960,0.9980,random,
+"Response(MoveNorth_HazardEdge, MoveSouth_AboveGoal)",Response,MoveNorth_HazardEdge,MoveSouth_AboveGoal,0.9614,1.0000,0.9700,1.0000,1,10,0.9980,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveNorth_HazardEdge, MoveSouth_MiddleRow)",Response,MoveNorth_HazardEdge,MoveSouth_MiddleRow,0.9614,1.0000,0.9700,1.0000,1,10,0.9980,1.0000,map,"AlternateResponse(MoveNorth_HazardEdge, MoveSouth_MiddleRow)"
+"Response(MoveEast_HazardEdge, MoveSouth_AboveGoal)",Response,MoveEast_HazardEdge,MoveSouth_AboveGoal,0.9657,1.0000,0.9600,1.0000,1,10,0.9980,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveWest_HazardEdge, MoveSouth_AboveGoal)",Response,MoveWest_HazardEdge,MoveSouth_AboveGoal,0.8271,1.0000,0.7900,1.0000,1,10,0.9980,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveNorth_MiddleRow, MoveSouth_AboveGoal)",Response,MoveNorth_MiddleRow,MoveSouth_AboveGoal,0.9786,1.0000,0.9667,1.0000,1,10,1.0000,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveNorth_MiddleRow, MoveSouth_MiddleRow)",Response,MoveNorth_MiddleRow,MoveSouth_MiddleRow,0.9786,1.0000,0.9667,1.0000,1,10,1.0000,1.0000,map,
+"Response(MoveNorth_MiddleRow, MoveSouth_TopRow)",Response,MoveNorth_MiddleRow,MoveSouth_TopRow,0.9786,1.0000,0.9667,1.0000,1,10,1.0000,1.0000,map,"AlternateResponse(MoveNorth_MiddleRow, MoveSouth_TopRow)"
+"Response(MoveEast_MiddleRow, MoveSouth_AboveGoal)",Response,MoveEast_MiddleRow,MoveSouth_AboveGoal,0.9729,1.0000,0.9767,1.0000,1,10,1.0000,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveEast_MiddleRow, MoveSouth_MiddleRow)",Response,MoveEast_MiddleRow,MoveSouth_MiddleRow,0.9729,1.0000,0.9767,1.0000,1,10,1.0000,1.0000,map,
+"Response(MoveSouth_MiddleRow, MoveSouth_AboveGoal)",Response,MoveSouth_MiddleRow,MoveSouth_AboveGoal,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveWest_MiddleRow, MoveSouth_AboveGoal)",Response,MoveWest_MiddleRow,MoveSouth_AboveGoal,0.9029,1.0000,0.8733,1.0000,1,10,0.9980,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveWest_MiddleRow, MoveSouth_MiddleRow)",Response,MoveWest_MiddleRow,MoveSouth_MiddleRow,0.9029,1.0000,0.8733,1.0000,1,10,0.9980,1.0000,map,
+"Response(MoveNorth_TopRow, MoveSouth_AboveGoal)",Response,MoveNorth_TopRow,MoveSouth_AboveGoal,0.9129,1.0000,0.9167,1.0000,1,10,1.0000,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveNorth_TopRow, MoveSouth_MiddleRow)",Response,MoveNorth_TopRow,MoveSouth_MiddleRow,0.9129,1.0000,0.9167,1.0000,1,10,1.0000,1.0000,map,
+"Response(MoveNorth_TopRow, MoveSouth_TopRow)",Response,MoveNorth_TopRow,MoveSouth_TopRow,0.9129,1.0000,0.9167,1.0000,1,10,1.0000,1.0000,map,
+"Response(MoveEast_TopRow, MoveSouth_AboveGoal)",Response,MoveEast_TopRow,MoveSouth_AboveGoal,0.9229,1.0000,0.9000,1.0000,1,10,1.0000,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveEast_TopRow, MoveSouth_MiddleRow)",Response,MoveEast_TopRow,MoveSouth_MiddleRow,0.9229,1.0000,0.9000,1.0000,1,10,1.0000,1.0000,map,
+"Response(MoveEast_TopRow, MoveSouth_TopRow)",Response,MoveEast_TopRow,MoveSouth_TopRow,0.9229,1.0000,0.9000,1.0000,1,10,1.0000,1.0000,map,
+"Response(MoveSouth_TopRow, MoveSouth_AboveGoal)",Response,MoveSouth_TopRow,MoveSouth_AboveGoal,0.9786,1.0000,0.9667,1.0000,1,10,1.0000,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveSouth_TopRow, MoveSouth_MiddleRow)",Response,MoveSouth_TopRow,MoveSouth_MiddleRow,0.9786,1.0000,0.9667,1.0000,1,10,1.0000,1.0000,map,
+"Response(MoveWest_TopRow, MoveSouth_AboveGoal)",Response,MoveWest_TopRow,MoveSouth_AboveGoal,0.8429,1.0000,0.8433,1.0000,1,10,1.0000,1.0000,map,End(MoveSouth_AboveGoal)
+"Response(MoveWest_TopRow, MoveSouth_MiddleRow)",Response,MoveWest_TopRow,MoveSouth_MiddleRow,0.8429,1.0000,0.8433,1.0000,1,10,1.0000,1.0000,map,
+"Response(MoveWest_TopRow, MoveSouth_TopRow)",Response,MoveWest_TopRow,MoveSouth_TopRow,0.8429,1.0000,0.8433,1.0000,1,10,1.0000,1.0000,map,
+"AlternateResponse(MoveSouth_Start, MoveNorth_Start)",AlternateResponse,MoveSouth_Start,MoveNorth_Start,0.5986,0.9189,0.5033,0.9205,1,7,1.0000,0.0060,learned,
+"AlternateResponse(MoveWest_Start, MoveNorth_Start)",AlternateResponse,MoveWest_Start,MoveNorth_Start,0.5800,0.9261,0.5667,0.9588,1,9,1.0000,0.0000,learned,
+"AlternateResponse(MoveNorth_AboveStart, MoveSouth_MiddleRow)",AlternateResponse,MoveNorth_AboveStart,MoveSouth_MiddleRow,0.7700,1.0000,0.7233,1.0000,1,10,0.9980,1.0000,map,
+"AlternateResponse(MoveEast_AboveStart, MoveSouth_MiddleRow)",AlternateResponse,MoveEast_AboveStart,MoveSouth_MiddleRow,0.8229,0.9062,0.8167,0.9061,1,5,1.0000,0.0220,learned,
+"AlternateResponse(MoveWest_AboveStart, MoveSouth_MiddleRow)",AlternateResponse,MoveWest_AboveStart,MoveSouth_MiddleRow,0.5714,0.9175,0.5033,0.9735,1,8,0.9960,0.0080,learned,
+"AlternateResponse(MoveNorth_HazardEdge, MoveSouth_MiddleRow)",AlternateResponse,MoveNorth_HazardEdge,MoveSouth_MiddleRow,0.9614,1.0000,0.9700,1.0000,1,10,0.9980,1.0000,map,
+"AlternateResponse(MoveNorth_MiddleRow, MoveSouth_TopRow)",AlternateResponse,MoveNorth_MiddleRow,MoveSouth_TopRow,0.9786,1.0000,0.9667,1.0000,1,10,1.0000,1.0000,map,
+"Precedence(MoveNorth_Start, MoveNorth_AboveStart)",Precedence,MoveNorth_Start,MoveNorth_AboveStart,0.7700,1.0000,0.7233,1.0000,1,10,0.9980,1.0000,map,
+"Precedence(MoveNorth_Start, MoveEast_AboveStart)",Precedence,MoveNorth_Start,MoveEast_AboveStart,0.8229,1.0000,0.8167,1.0000,1,10,1.0000,1.0000,map,
+"Precedence(MoveNorth_Start, MoveWest_AboveStart)",Precedence,MoveNorth_Start,MoveWest_AboveStart,0.5714,1.0000,0.5033,1.0000,1,9,0.9960,1.0000,map,
+"Precedence(MoveNorth_Start, MoveNorth_HazardEdge)",Precedence,MoveNorth_Start,MoveNorth_HazardEdge,0.9614,1.0000,0.9700,1.0000,1,10,0.9980,1.0000,map,
+"Precedence(MoveNorth_Start, MoveEast_HazardEdge)",Precedence,MoveNorth_Start,MoveEast_HazardEdge,0.9657,1.0000,0.9600,1.0000,1,10,0.9980,1.0000,map,
+"Precedence(MoveNorth_Start, MoveWest_HazardEdge)",Precedence,MoveNorth_Start,MoveWest_HazardEdge,0.8271,1.0000,0.7900,1.0000,1,10,0.9980,1.0000,map,
+"Precedence(MoveNorth_Start, MoveSouth_AboveGoal)",Precedence,MoveNorth_Start,MoveSouth_AboveGoal,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,"AlternatePrecedence(MoveNorth_Start, MoveSouth_AboveGoal)"
+"Precedence(MoveNorth_Start, MoveNorth_MiddleRow)",Precedence,MoveNorth_Start,MoveNorth_MiddleRow,0.9786,1.0000,0.9667,1.0000,1,10,1.0000,1.0000,map,
+"Precedence(MoveNorth_Start, MoveEast_MiddleRow)",Precedence,MoveNorth_Start,MoveEast_MiddleRow,0.9729,1.0000,0.9767,1.0000,1,10,1.0000,1.0000,map,
+"Precedence(MoveNorth_Start, MoveSouth_MiddleRow)",Precedence,MoveNorth_Start,MoveSouth_MiddleRow,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"Precedence(MoveNorth_Start, MoveWest_MiddleRow)",Precedence,MoveNorth_Start,MoveWest_MiddleRow,0.9029,1.0000,0.8733,1.0000,1,10,0.9980,1.0000,map,
+"Precedence(MoveNorth_Start, MoveNorth_TopRow)",Precedence,MoveNorth_Start,MoveNorth_TopRow,0.9129,1.0000,0.9167,1.0000,1,10,1.0000,1.0000,map,
+"Precedence(MoveNorth_Start, MoveEast_TopRow)",Precedence,MoveNorth_Start,MoveEast_TopRow,0.9229,1.0000,0.9000,1.0000,1,10,1.0000,1.0000,map,
+"Precedence(MoveNorth_Start, MoveSouth_TopRow)",Precedence,MoveNorth_Start,MoveSouth_TopRow,0.9786,1.0000,0.9667,1.0000,1,10,1.0000,1.0000,map,
+"Precedence(MoveNorth_Start, MoveWest_TopRow)",Precedence,MoveNorth_Start,MoveWest_TopRow,0.8429,1.0000,0.8433,1.0000,1,10,1.0000,1.0000,map,
+"Precedence(MoveNorth_HazardEdge, MoveSouth_AboveGoal)",Precedence,MoveNorth_HazardEdge,MoveSouth_AboveGoal,1.0000,0.9614,1.0000,0.9700,1,10,1.0000,0.9980,random,"AlternatePrecedence(MoveNorth_HazardEdge, MoveSouth_AboveGoal)"
+"Precedence(MoveEast_HazardEdge, MoveSouth_AboveGoal)",Precedence,MoveEast_HazardEdge,MoveSouth_AboveGoal,1.0000,0.9657,1.0000,0.9600,1,10,1.0000,0.9980,random,"AlternatePrecedence(MoveEast_HazardEdge, MoveSouth_AboveGoal)"
+"Precedence(MoveNorth_MiddleRow, MoveSouth_AboveGoal)",Precedence,MoveNorth_MiddleRow,MoveSouth_AboveGoal,1.0000,0.9786,1.0000,0.9667,1,10,1.0000,1.0000,random,"AlternatePrecedence(MoveNorth_MiddleRow, MoveSouth_AboveGoal)"
+"Precedence(MoveNorth_MiddleRow, MoveNorth_TopRow)",Precedence,MoveNorth_MiddleRow,MoveNorth_TopRow,0.9129,1.0000,0.9167,1.0000,1,10,1.0000,1.0000,map,
+"Precedence(MoveNorth_MiddleRow, MoveEast_TopRow)",Precedence,MoveNorth_MiddleRow,MoveEast_TopRow,0.9229,1.0000,0.9000,1.0000,1,10,1.0000,1.0000,map,
+"Precedence(MoveNorth_MiddleRow, MoveSouth_TopRow)",Precedence,MoveNorth_MiddleRow,MoveSouth_TopRow,0.9786,1.0000,0.9667,1.0000,1,10,1.0000,1.0000,map,"AlternatePrecedence(MoveNorth_MiddleRow, MoveSouth_TopRow)"
+"Precedence(MoveNorth_MiddleRow, MoveWest_TopRow)",Precedence,MoveNorth_MiddleRow,MoveWest_TopRow,0.8429,1.0000,0.8433,1.0000,1,10,1.0000,1.0000,map,
+"Precedence(MoveEast_MiddleRow, MoveSouth_AboveGoal)",Precedence,MoveEast_MiddleRow,MoveSouth_AboveGoal,1.0000,0.9729,1.0000,0.9767,1,10,1.0000,1.0000,random,"AlternatePrecedence(MoveEast_MiddleRow, MoveSouth_AboveGoal)"
+"Precedence(MoveSouth_MiddleRow, MoveSouth_AboveGoal)",Precedence,MoveSouth_MiddleRow,MoveSouth_AboveGoal,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,random,"AlternatePrecedence(MoveSouth_MiddleRow, MoveSouth_AboveGoal)"
+"Precedence(MoveWest_MiddleRow, MoveSouth_AboveGoal)",Precedence,MoveWest_MiddleRow,MoveSouth_AboveGoal,1.0000,0.9029,1.0000,0.8733,0,6,1.0000,0.9980,random,"AlternatePrecedence(MoveWest_MiddleRow, MoveSouth_AboveGoal)"
+"Precedence(MoveNorth_TopRow, MoveSouth_AboveGoal)",Precedence,MoveNorth_TopRow,MoveSouth_AboveGoal,1.0000,0.9129,1.0000,0.9167,1,8,1.0000,1.0000,random,"AlternatePrecedence(MoveNorth_TopRow, MoveSouth_AboveGoal)"
+"Precedence(MoveEast_TopRow, MoveSouth_AboveGoal)",Precedence,MoveEast_TopRow,MoveSouth_AboveGoal,1.0000,0.9229,1.0000,0.9000,1,8,1.0000,1.0000,random,"AlternatePrecedence(MoveEast_TopRow, MoveSouth_AboveGoal)"
+"Precedence(MoveSouth_TopRow, MoveSouth_AboveGoal)",Precedence,MoveSouth_TopRow,MoveSouth_AboveGoal,1.0000,0.9786,1.0000,0.9667,1,10,1.0000,1.0000,random,"AlternatePrecedence(MoveSouth_TopRow, MoveSouth_AboveGoal)"
+"AlternatePrecedence(MoveNorth_Start, MoveSouth_AboveGoal)",AlternatePrecedence,MoveNorth_Start,MoveSouth_AboveGoal,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"AlternatePrecedence(MoveNorth_HazardEdge, MoveSouth_AboveGoal)",AlternatePrecedence,MoveNorth_HazardEdge,MoveSouth_AboveGoal,1.0000,0.9614,1.0000,0.9700,1,10,1.0000,0.9980,random,
+"AlternatePrecedence(MoveEast_HazardEdge, MoveSouth_AboveGoal)",AlternatePrecedence,MoveEast_HazardEdge,MoveSouth_AboveGoal,1.0000,0.9657,1.0000,0.9600,1,10,1.0000,0.9980,random,
+"AlternatePrecedence(MoveNorth_MiddleRow, MoveSouth_AboveGoal)",AlternatePrecedence,MoveNorth_MiddleRow,MoveSouth_AboveGoal,1.0000,0.9786,1.0000,0.9667,1,10,1.0000,1.0000,random,
+"AlternatePrecedence(MoveNorth_MiddleRow, MoveSouth_TopRow)",AlternatePrecedence,MoveNorth_MiddleRow,MoveSouth_TopRow,0.9786,1.0000,0.9667,1.0000,1,10,1.0000,1.0000,map,
+"AlternatePrecedence(MoveEast_MiddleRow, MoveSouth_AboveGoal)",AlternatePrecedence,MoveEast_MiddleRow,MoveSouth_AboveGoal,1.0000,0.9729,1.0000,0.9767,1,10,1.0000,1.0000,random,
+"AlternatePrecedence(MoveSouth_MiddleRow, MoveSouth_AboveGoal)",AlternatePrecedence,MoveSouth_MiddleRow,MoveSouth_AboveGoal,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,random,
+"AlternatePrecedence(MoveWest_MiddleRow, MoveSouth_AboveGoal)",AlternatePrecedence,MoveWest_MiddleRow,MoveSouth_AboveGoal,1.0000,0.9029,1.0000,0.8733,0,6,1.0000,0.9980,random,
+"AlternatePrecedence(MoveNorth_TopRow, MoveSouth_AboveGoal)",AlternatePrecedence,MoveNorth_TopRow,MoveSouth_AboveGoal,1.0000,0.9129,1.0000,0.9167,1,8,1.0000,1.0000,random,
+"AlternatePrecedence(MoveEast_TopRow, MoveSouth_AboveGoal)",AlternatePrecedence,MoveEast_TopRow,MoveSouth_AboveGoal,1.0000,0.9229,1.0000,0.9000,1,8,1.0000,1.0000,random,
+"AlternatePrecedence(MoveSouth_TopRow, MoveSouth_AboveGoal)",AlternatePrecedence,MoveSouth_TopRow,MoveSouth_AboveGoal,1.0000,0.9786,1.0000,0.9667,1,10,1.0000,1.0000,random,
+"NotResponse(MoveNorth_Start, MoveEast_Start)",NotResponse,MoveNorth_Start,MoveEast_Start,1.0000,0.9300,1.0000,0.9633,1,10,1.0000,0.0040,learned,
+"NotResponse(MoveNorth_AboveStart, MoveEast_Start)",NotResponse,MoveNorth_AboveStart,MoveEast_Start,0.7700,0.9314,0.7233,0.9677,1,10,0.9980,0.0040,learned,
+"NotResponse(MoveEast_AboveStart, MoveEast_Start)",NotResponse,MoveEast_AboveStart,MoveEast_Start,0.8229,0.9375,0.8167,0.9755,1,10,1.0000,0.0080,learned,
+"NotResponse(MoveWest_AboveStart, MoveEast_Start)",NotResponse,MoveWest_AboveStart,MoveEast_Start,0.5714,0.9100,0.5033,0.9404,1,8,0.9960,0.0020,learned,
+"NotResponse(MoveNorth_HazardEdge, MoveEast_Start)",NotResponse,MoveNorth_HazardEdge,MoveEast_Start,0.9614,0.9495,0.9700,0.9759,1,10,0.9980,0.0120,learned,
+"NotResponse(MoveEast_HazardEdge, MoveEast_Start)",NotResponse,MoveEast_HazardEdge,MoveEast_Start,0.9657,0.9482,0.9600,0.9757,1,10,0.9980,0.0080,learned,
+"NotResponse(MoveWest_HazardEdge, MoveEast_Start)",NotResponse,MoveWest_HazardEdge,MoveEast_Start,0.8271,0.9430,0.7900,0.9705,1,10,0.9980,0.0060,learned,
+"NotResponse(MoveSouth_AboveGoal, MoveNorth_Start)",NotResponse,MoveSouth_AboveGoal,MoveNorth_Start,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveEast_Start)",NotResponse,MoveSouth_AboveGoal,MoveEast_Start,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveSouth_Start)",NotResponse,MoveSouth_AboveGoal,MoveSouth_Start,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveWest_Start)",NotResponse,MoveSouth_AboveGoal,MoveWest_Start,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveNorth_AboveStart)",NotResponse,MoveSouth_AboveGoal,MoveNorth_AboveStart,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveEast_AboveStart)",NotResponse,MoveSouth_AboveGoal,MoveEast_AboveStart,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveSouth_AboveStart)",NotResponse,MoveSouth_AboveGoal,MoveSouth_AboveStart,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveWest_AboveStart)",NotResponse,MoveSouth_AboveGoal,MoveWest_AboveStart,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveNorth_HazardEdge)",NotResponse,MoveSouth_AboveGoal,MoveNorth_HazardEdge,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveEast_HazardEdge)",NotResponse,MoveSouth_AboveGoal,MoveEast_HazardEdge,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveSouth_HazardEdge)",NotResponse,MoveSouth_AboveGoal,MoveSouth_HazardEdge,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveWest_HazardEdge)",NotResponse,MoveSouth_AboveGoal,MoveWest_HazardEdge,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveNorth_AboveGoal)",NotResponse,MoveSouth_AboveGoal,MoveNorth_AboveGoal,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveEast_AboveGoal)",NotResponse,MoveSouth_AboveGoal,MoveEast_AboveGoal,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveWest_AboveGoal)",NotResponse,MoveSouth_AboveGoal,MoveWest_AboveGoal,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveNorth_MiddleRow)",NotResponse,MoveSouth_AboveGoal,MoveNorth_MiddleRow,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveEast_MiddleRow)",NotResponse,MoveSouth_AboveGoal,MoveEast_MiddleRow,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveSouth_MiddleRow)",NotResponse,MoveSouth_AboveGoal,MoveSouth_MiddleRow,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveWest_MiddleRow)",NotResponse,MoveSouth_AboveGoal,MoveWest_MiddleRow,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveNorth_TopRow)",NotResponse,MoveSouth_AboveGoal,MoveNorth_TopRow,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveEast_TopRow)",NotResponse,MoveSouth_AboveGoal,MoveEast_TopRow,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveSouth_TopRow)",NotResponse,MoveSouth_AboveGoal,MoveSouth_TopRow,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveSouth_AboveGoal, MoveWest_TopRow)",NotResponse,MoveSouth_AboveGoal,MoveWest_TopRow,1.0000,1.0000,1.0000,1.0000,1,10,1.0000,1.0000,map,
+"NotResponse(MoveNorth_MiddleRow, MoveEast_Start)",NotResponse,MoveNorth_MiddleRow,MoveEast_Start,0.9786,0.9518,0.9667,0.9724,1,10,1.0000,0.0100,learned,
+"NotResponse(MoveEast_MiddleRow, MoveEast_Start)",NotResponse,MoveEast_MiddleRow,MoveEast_Start,0.9729,0.9486,0.9767,0.9761,1,10,1.0000,0.0080,learned,
+"NotResponse(MoveSouth_MiddleRow, MoveEast_Start)",NotResponse,MoveSouth_MiddleRow,MoveEast_Start,1.0000,0.9429,1.0000,0.9733,1,10,1.0000,0.0060,learned,
+"NotResponse(MoveWest_MiddleRow, MoveEast_Start)",NotResponse,MoveWest_MiddleRow,MoveEast_Start,0.9029,0.9430,0.8733,0.9733,1,10,0.9980,0.0100,learned,
+"NotResponse(MoveNorth_TopRow, MoveEast_Start)",NotResponse,MoveNorth_TopRow,MoveEast_Start,0.9129,0.9499,0.9167,0.9709,1,10,1.0000,0.0100,learned,
+"NotResponse(MoveEast_TopRow, MoveEast_Start)",NotResponse,MoveEast_TopRow,MoveEast_Start,0.9229,0.9520,0.9000,0.9741,1,10,1.0000,0.0120,learned,
+"NotResponse(MoveSouth_TopRow, MoveEast_Start)",NotResponse,MoveSouth_TopRow,MoveEast_Start,0.9786,0.9518,0.9667,0.9724,1,10,1.0000,0.0100,learned,
+"NotResponse(MoveWest_TopRow, MoveEast_Start)",NotResponse,MoveWest_TopRow,MoveEast_Start,0.8429,0.9475,0.8433,0.9763,1,10,1.0000,0.0100,learned,

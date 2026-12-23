@@ -1,0 +1,51 @@
+rule,kept_by,q_coverage,q_confidence,sarsa_coverage,sarsa_confidence,heldout_ok,min_seeds_ok
+Init(MoveNorth_Start),both,1.0000,0.9223,1.0000,0.9271,1,10
+Absence(MoveEast_Start),both,1.0000,0.9654,1.0000,0.9723,1,10
+Absence(MoveSouth_Start),both,1.0000,0.9643,1.0000,0.9743,1,10
+Absence(MoveWest_Start),both,1.0000,0.9629,1.0000,0.9737,1,10
+Absence(MoveSouth_AboveStart),both,1.0000,0.9677,1.0000,0.9763,1,10
+Absence(MoveWest_AboveStart),both,1.0000,0.9646,1.0000,0.9677,1,10
+Absence(MoveNorth_AboveGoal),both,1.0000,0.9720,1.0000,0.9737,1,10
+Absence(MoveEast_AboveGoal),both,1.0000,0.9671,1.0000,0.9694,1,10
+Absence(MoveWest_AboveGoal),both,1.0000,0.9746,1.0000,0.9703,1,10
+Absence(MoveNorth_TopRow),both,1.0000,0.9943,1.0000,0.9023,1,7
+Absence(MoveNorth_AboveStart),q_learning,1.0000,0.9583,1.0000,0.0269,1,10
+Absence(MoveNorth_MiddleRow),q_learning,1.0000,0.9843,1.0000,0.5040,1,10
+Absence(MoveWest_MiddleRow),q_learning,1.0000,0.9800,1.0000,0.7989,1,10
+Absence(MoveEast_TopRow),q_learning,1.0000,0.9903,1.0000,0.5343,1,10
+Absence(MoveSouth_TopRow),q_learning,1.0000,0.9843,1.0000,0.5040,1,10
+Absence(MoveWest_TopRow),q_learning,1.0000,0.9977,1.0000,0.8989,1,10
+"AlternateResponse(MoveNorth_Start, MoveEast_HazardEdge)",q_learning,1.0000,0.9369,1.0000,0.0780,1,10
+"ChainResponse(MoveNorth_Start, MoveEast_AboveStart)",q_learning,1.0000,0.9017,1.0000,0.0260,0,5
+"ChainResponse(MoveEast_AboveStart, MoveEast_HazardEdge)",q_learning,0.9834,0.9073,0.0306,0.0841,1,8
+"Precedence(MoveEast_AboveStart, MoveEast_HazardEdge)",q_learning,1.0000,0.9800,0.0823,0.0625,1,10
+"ChainPrecedence(MoveNorth_Start, MoveEast_AboveStart)",q_learning,0.9834,0.9265,0.0306,0.9439,1,9
+"ChainPrecedence(MoveEast_HazardEdge, MoveSouth_AboveGoal)",q_learning,1.0000,0.9183,1.0000,0.0437,1,8
+Absence(MoveEast_AboveStart),sarsa,1.0000,0.0166,1.0000,0.9694,1,10
+Absence(MoveEast_HazardEdge),sarsa,1.0000,0.0000,1.0000,0.9177,1,9
+Absence(MoveSouth_HazardEdge),sarsa,1.0000,0.7603,1.0000,0.9906,1,10
+Absence(MoveWest_HazardEdge),sarsa,1.0000,0.7551,1.0000,0.9940,1,10
+Exactly1(MoveNorth_Start),sarsa,1.0000,0.7426,1.0000,0.9671,1,10
+Exactly1(MoveNorth_AboveStart),sarsa,1.0000,0.0411,1.0000,0.9374,1,10
+"AlternateResponse(MoveNorth_Start, MoveSouth_AboveGoal)",sarsa,1.0000,0.7426,1.0000,0.9671,1,10
+"AlternateResponse(MoveNorth_Start, MoveSouth_MiddleRow)",sarsa,1.0000,0.2166,1.0000,0.9757,1,10
+"AlternateResponse(MoveNorth_AboveStart, MoveSouth_AboveGoal)",sarsa,0.0417,0.9863,0.9731,0.9633,1,10
+"ChainResponse(MoveNorth_Start, MoveNorth_AboveStart)",sarsa,1.0000,0.0231,1.0000,0.9203,1,10
+"Precedence(MoveNorth_AboveStart, MoveEast_MiddleRow)",sarsa,0.1829,0.1656,0.8494,0.9734,1,8
+"Precedence(MoveNorth_AboveStart, MoveSouth_MiddleRow)",sarsa,0.3071,0.1302,1.0000,0.9723,1,10
+"ChainPrecedence(MoveNorth_Start, MoveNorth_AboveStart)",sarsa,0.0417,0.9658,0.9731,0.9422,1,10
+"ChainPrecedence(MoveSouth_MiddleRow, MoveSouth_AboveGoal)",sarsa,1.0000,0.0503,1.0000,0.9269,1,10
+"NotCoExistence(MoveNorth_HazardEdge, MoveNorth_MiddleRow)",sarsa,0.2589,0.9525,0.6180,0.9209,1,3
+"NotCoExistence(MoveNorth_HazardEdge, MoveEast_TopRow)",sarsa,0.2577,0.9712,0.5949,0.9299,1,3
+"NotCoExistence(MoveNorth_HazardEdge, MoveSouth_TopRow)",sarsa,0.2589,0.9525,0.6180,0.9209,1,3
+"NotCoExistence(MoveEast_MiddleRow, MoveWest_TopRow)",sarsa,0.1834,0.9907,0.8891,0.9309,1,8
+"NotResponse(MoveNorth_AboveStart, MoveNorth_Start)",sarsa,0.0417,0.7534,0.9731,0.9915,1,10
+"NotResponse(MoveEast_MiddleRow, MoveNorth_Start)",sarsa,0.1829,0.8859,0.8494,0.9906,1,8
+"NotResponse(MoveEast_MiddleRow, MoveNorth_AboveStart)",sarsa,0.1829,0.9969,0.8494,0.9889,1,8
+"NotResponse(MoveSouth_MiddleRow, MoveNorth_Start)",sarsa,0.3071,0.8716,1.0000,0.9911,1,10
+"NotResponse(MoveSouth_MiddleRow, MoveNorth_AboveStart)",sarsa,0.3071,0.9926,1.0000,0.9634,1,10
+"NotResponse(MoveSouth_MiddleRow, MoveNorth_MiddleRow)",sarsa,0.3071,0.9926,1.0000,0.9560,1,10
+"NotResponse(MoveSouth_MiddleRow, MoveWest_MiddleRow)",sarsa,0.3071,0.9926,1.0000,0.9700,1,10
+"NotResponse(MoveSouth_MiddleRow, MoveEast_TopRow)",sarsa,0.3071,0.9953,1.0000,0.9646,1,10
+"NotResponse(MoveSouth_MiddleRow, MoveSouth_TopRow)",sarsa,0.3071,0.9926,1.0000,0.9560,1,10
+"NotResponse(MoveSouth_MiddleRow, MoveWest_TopRow)",sarsa,0.3071,0.9991,1.0000,0.9949,1,10
