@@ -1,0 +1,51 @@
+- {'time': 1798039112.1452675, 'behavior': 'SquarePatrol', 'autonomy': 2, 'logger': 'flexbe.initialize', 'loglevel': 'INFO'}
+- {'time': 1798039112.4058776, 'name': 'LogStart', 'state': 'LogMessageState', 'path': '/LogStart', 'event': 'start', 'duration': 1.7166e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039112.4068367, 'name': 'Forward1', 'state': 'MoveForwardState', 'path': '/Forward1', 'event': 'start', 'duration': 2.2244000000000003e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039112.406928, 'name': 'Turn1', 'state': 'TurnLeftState', 'path': '/Turn1', 'event': 'start', 'duration': 6.3490000000000005e-06, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039112.406991, 'name': 'Forward2', 'state': 'MoveForwardState', 'path': '/Forward2', 'event': 'start', 'duration': 6.294e-06, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039112.407044, 'name': 'Turn2', 'state': 'TurnLeftState', 'path': '/Turn2', 'event': 'start', 'duration': 5.760000000000001e-06, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039112.4070935, 'name': 'Forward3', 'state': 'MoveForwardState', 'path': '/Forward3', 'event': 'start', 'duration': 5.961e-06, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039112.407141, 'name': 'Turn3', 'state': 'TurnLeftState', 'path': '/Turn3', 'event': 'start', 'duration': 5.2890000000000005e-06, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039112.4071856, 'name': 'Forward4', 'state': 'MoveForwardState', 'path': '/Forward4', 'event': 'start', 'duration': 5.253e-06, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039112.407228, 'name': 'Turn4', 'state': 'TurnLeftState', 'path': '/Turn4', 'event': 'start', 'duration': 5.162000000000001e-06, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039112.4079523, 'name': 'StopRobot', 'state': 'StopRobotState', 'path': '/StopRobot', 'event': 'start', 'duration': 0.0006706700000000001, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039112.4153695, 'name': 'LogStart', 'state': 'LogMessageState', 'path': '/LogStart', 'event': 'enter', 'duration': 0.0007487030000000001, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039112.4156082, 'name': 'LogStart', 'state': 'LogMessageState', 'path': '/LogStart', 'outcome': 'done', 'logger': 'flexbe.outcomes', 'loglevel': 'INFO'}
+- {'time': 1798039112.4158428, 'name': 'LogStart', 'state': 'LogMessageState', 'path': '/LogStart', 'event': 'exit', 'duration': 2.3185000000000002e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039112.4173996, 'name': 'Forward1', 'state': 'MoveForwardState', 'path': '/Forward1', 'event': 'enter', 'duration': 0.001090651, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039116.4810789, 'name': 'Forward1', 'state': 'MoveForwardState', 'path': '/Forward1', 'outcome': 'done', 'logger': 'flexbe.outcomes', 'loglevel': 'INFO'}
+- {'time': 1798039116.481446, 'name': 'Forward1', 'state': 'MoveForwardState', 'path': '/Forward1', 'event': 'exit', 'duration': 0.000103672, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039116.4827874, 'name': 'Turn1', 'state': 'TurnLeftState', 'path': '/Turn1', 'event': 'enter', 'duration': 0.001059554, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039123.573375, 'name': 'Turn1', 'state': 'TurnLeftState', 'path': '/Turn1', 'outcome': 'done', 'logger': 'flexbe.outcomes', 'loglevel': 'INFO'}
+- {'time': 1798039123.5737505, 'name': 'Turn1', 'state': 'TurnLeftState', 'path': '/Turn1', 'event': 'exit', 'duration': 0.00010821100000000001, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039123.5751624, 'name': 'Forward2', 'state': 'MoveForwardState', 'path': '/Forward2', 'event': 'enter', 'duration': 0.001050755, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039127.6411307, 'name': 'Forward2', 'state': 'MoveForwardState', 'path': '/Forward2', 'outcome': 'done', 'logger': 'flexbe.outcomes', 'loglevel': 'INFO'}
+- {'time': 1798039127.6417658, 'name': 'Forward2', 'state': 'MoveForwardState', 'path': '/Forward2', 'event': 'exit', 'duration': 0.00020162600000000002, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039127.644083, 'name': 'Turn2', 'state': 'TurnLeftState', 'path': '/Turn2', 'event': 'enter', 'duration': 0.0016446310000000001, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039134.771032, 'name': 'Turn2', 'state': 'TurnLeftState', 'path': '/Turn2', 'outcome': 'done', 'logger': 'flexbe.outcomes', 'loglevel': 'INFO'}
+- {'time': 1798039134.7714052, 'name': 'Turn2', 'state': 'TurnLeftState', 'path': '/Turn2', 'event': 'exit', 'duration': 0.000102398, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039134.7726545, 'name': 'Forward3', 'state': 'MoveForwardState', 'path': '/Forward3', 'event': 'enter', 'duration': 0.0009376, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039138.7501638, 'name': 'Forward3', 'state': 'MoveForwardState', 'path': '/Forward3', 'outcome': 'done', 'logger': 'flexbe.outcomes', 'loglevel': 'INFO'}
+- {'time': 1798039138.753788, 'name': 'Forward3', 'state': 'MoveForwardState', 'path': '/Forward3', 'event': 'exit', 'duration': 0.00023318700000000002, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039138.7559507, 'name': 'Turn3', 'state': 'TurnLeftState', 'path': '/Turn3', 'event': 'enter', 'duration': 0.001542367, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039145.8999085, 'name': 'Turn3', 'state': 'TurnLeftState', 'path': '/Turn3', 'outcome': 'done', 'logger': 'flexbe.outcomes', 'loglevel': 'INFO'}
+- {'time': 1798039145.9044392, 'name': 'Turn3', 'state': 'TurnLeftState', 'path': '/Turn3', 'event': 'exit', 'duration': 0.00017634900000000002, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039145.9057925, 'name': 'Forward4', 'state': 'MoveForwardState', 'path': '/Forward4', 'event': 'enter', 'duration': 0.0009703310000000001, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039149.8809228, 'name': 'Forward4', 'state': 'MoveForwardState', 'path': '/Forward4', 'outcome': 'done', 'logger': 'flexbe.outcomes', 'loglevel': 'INFO'}
+- {'time': 1798039149.8813028, 'name': 'Forward4', 'state': 'MoveForwardState', 'path': '/Forward4', 'event': 'exit', 'duration': 9.7669e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039149.8872998, 'name': 'Turn4', 'state': 'TurnLeftState', 'path': '/Turn4', 'event': 'enter', 'duration': 0.005655673, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.0287929, 'name': 'Turn4', 'state': 'TurnLeftState', 'path': '/Turn4', 'outcome': 'done', 'logger': 'flexbe.outcomes', 'loglevel': 'INFO'}
+- {'time': 1798039157.0290065, 'name': 'Turn4', 'state': 'TurnLeftState', 'path': '/Turn4', 'event': 'exit', 'duration': 5.4327000000000003e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.0296576, 'name': 'StopRobot', 'state': 'StopRobotState', 'path': '/StopRobot', 'event': 'enter', 'duration': 0.00047465900000000005, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.0297642, 'name': 'StopRobot', 'state': 'StopRobotState', 'path': '/StopRobot', 'outcome': 'done', 'logger': 'flexbe.outcomes', 'loglevel': 'INFO'}
+- {'time': 1798039157.0298047, 'name': 'StopRobot', 'state': 'StopRobotState', 'path': '/StopRobot', 'event': 'exit', 'duration': 4.665e-06, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.030604, 'name': 'LogStart', 'state': 'LogMessageState', 'path': '/LogStart', 'event': 'stop', 'duration': 9.439e-06, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.030848, 'name': 'Forward1', 'state': 'MoveForwardState', 'path': '/Forward1', 'event': 'stop', 'duration': 6.5756e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.0310643, 'name': 'Turn1', 'state': 'TurnLeftState', 'path': '/Turn1', 'event': 'stop', 'duration': 7.3207e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.0312538, 'name': 'Forward2', 'state': 'MoveForwardState', 'path': '/Forward2', 'event': 'stop', 'duration': 5.1822000000000006e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.0314467, 'name': 'Turn2', 'state': 'TurnLeftState', 'path': '/Turn2', 'event': 'stop', 'duration': 4.8805000000000005e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.0317237, 'name': 'Forward3', 'state': 'MoveForwardState', 'path': '/Forward3', 'event': 'stop', 'duration': 5.5729e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.0319, 'name': 'Turn3', 'state': 'TurnLeftState', 'path': '/Turn3', 'event': 'stop', 'duration': 5.2695e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.0320435, 'name': 'Forward4', 'state': 'MoveForwardState', 'path': '/Forward4', 'event': 'stop', 'duration': 4.2502e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.0322168, 'name': 'Turn4', 'state': 'TurnLeftState', 'path': '/Turn4', 'event': 'stop', 'duration': 8.3442e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}
+- {'time': 1798039157.0323443, 'name': 'StopRobot', 'state': 'StopRobotState', 'path': '/StopRobot', 'event': 'stop', 'duration': 3.9121e-05, 'logger': 'flexbe.events', 'loglevel': 'INFO'}

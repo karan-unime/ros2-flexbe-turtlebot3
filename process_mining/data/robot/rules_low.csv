@@ -1,0 +1,266 @@
+rule,template,coverage,confidence,heldout_ok,origin,implied_by
+Init(LogStart_done),Init,1.0,1.0,1,program,
+End(StopRobot_done),End,1.0,1.0,1,program,
+Existence(Forward1_done),Existence,1.0,1.0,1,program,Exactly1(Forward1_done)
+Existence(Forward2_done),Existence,1.0,1.0,1,program,Exactly1(Forward2_done)
+Existence(Forward3_done),Existence,1.0,1.0,1,program,Exactly1(Forward3_done)
+Existence(Forward4_done),Existence,1.0,1.0,1,program,Exactly1(Forward4_done)
+Existence(LogStart_done),Existence,1.0,1.0,1,program,Init(LogStart_done)
+Existence(StopRobot_done),Existence,1.0,1.0,1,program,End(StopRobot_done)
+Existence(Turn1_done),Existence,1.0,1.0,1,program,Exactly1(Turn1_done)
+Existence(Turn2_done),Existence,1.0,1.0,1,program,Exactly1(Turn2_done)
+Existence(Turn3_done),Existence,1.0,1.0,1,program,Exactly1(Turn3_done)
+Existence(Turn4_done),Existence,1.0,1.0,1,program,Exactly1(Turn4_done)
+Exactly1(Forward1_done),Exactly1,1.0,1.0,1,program,
+Exactly1(Forward2_done),Exactly1,1.0,1.0,1,program,
+Exactly1(Forward3_done),Exactly1,1.0,1.0,1,program,
+Exactly1(Forward4_done),Exactly1,1.0,1.0,1,program,
+Exactly1(LogStart_done),Exactly1,1.0,1.0,1,program,
+Exactly1(StopRobot_done),Exactly1,1.0,1.0,1,program,
+Exactly1(Turn1_done),Exactly1,1.0,1.0,1,program,
+Exactly1(Turn2_done),Exactly1,1.0,1.0,1,program,
+Exactly1(Turn3_done),Exactly1,1.0,1.0,1,program,
+Exactly1(Turn4_done),Exactly1,1.0,1.0,1,program,
+"Response(Forward1_done, Forward2_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward1_done, Forward2_done)"
+"Response(Forward1_done, Forward3_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward1_done, Forward3_done)"
+"Response(Forward1_done, Forward4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward1_done, Forward4_done)"
+"Response(Forward1_done, StopRobot_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward1_done, StopRobot_done)"
+"Response(Forward1_done, Turn1_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward1_done, Turn1_done)"
+"Response(Forward1_done, Turn2_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward1_done, Turn2_done)"
+"Response(Forward1_done, Turn3_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward1_done, Turn3_done)"
+"Response(Forward1_done, Turn4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward1_done, Turn4_done)"
+"Response(Forward2_done, Forward3_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward2_done, Forward3_done)"
+"Response(Forward2_done, Forward4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward2_done, Forward4_done)"
+"Response(Forward2_done, StopRobot_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward2_done, StopRobot_done)"
+"Response(Forward2_done, Turn2_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward2_done, Turn2_done)"
+"Response(Forward2_done, Turn3_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward2_done, Turn3_done)"
+"Response(Forward2_done, Turn4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward2_done, Turn4_done)"
+"Response(Forward3_done, Forward4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward3_done, Forward4_done)"
+"Response(Forward3_done, StopRobot_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward3_done, StopRobot_done)"
+"Response(Forward3_done, Turn3_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward3_done, Turn3_done)"
+"Response(Forward3_done, Turn4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward3_done, Turn4_done)"
+"Response(Forward4_done, StopRobot_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward4_done, StopRobot_done)"
+"Response(Forward4_done, Turn4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Forward4_done, Turn4_done)"
+"Response(LogStart_done, Forward1_done)",Response,1.0,1.0,1,program,"AlternateResponse(LogStart_done, Forward1_done)"
+"Response(LogStart_done, Forward2_done)",Response,1.0,1.0,1,program,"AlternateResponse(LogStart_done, Forward2_done)"
+"Response(LogStart_done, Forward3_done)",Response,1.0,1.0,1,program,"AlternateResponse(LogStart_done, Forward3_done)"
+"Response(LogStart_done, Forward4_done)",Response,1.0,1.0,1,program,"AlternateResponse(LogStart_done, Forward4_done)"
+"Response(LogStart_done, StopRobot_done)",Response,1.0,1.0,1,program,"AlternateResponse(LogStart_done, StopRobot_done)"
+"Response(LogStart_done, Turn1_done)",Response,1.0,1.0,1,program,"AlternateResponse(LogStart_done, Turn1_done)"
+"Response(LogStart_done, Turn2_done)",Response,1.0,1.0,1,program,"AlternateResponse(LogStart_done, Turn2_done)"
+"Response(LogStart_done, Turn3_done)",Response,1.0,1.0,1,program,"AlternateResponse(LogStart_done, Turn3_done)"
+"Response(LogStart_done, Turn4_done)",Response,1.0,1.0,1,program,"AlternateResponse(LogStart_done, Turn4_done)"
+"Response(Turn1_done, Forward2_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn1_done, Forward2_done)"
+"Response(Turn1_done, Forward3_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn1_done, Forward3_done)"
+"Response(Turn1_done, Forward4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn1_done, Forward4_done)"
+"Response(Turn1_done, StopRobot_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn1_done, StopRobot_done)"
+"Response(Turn1_done, Turn2_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn1_done, Turn2_done)"
+"Response(Turn1_done, Turn3_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn1_done, Turn3_done)"
+"Response(Turn1_done, Turn4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn1_done, Turn4_done)"
+"Response(Turn2_done, Forward3_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn2_done, Forward3_done)"
+"Response(Turn2_done, Forward4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn2_done, Forward4_done)"
+"Response(Turn2_done, StopRobot_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn2_done, StopRobot_done)"
+"Response(Turn2_done, Turn3_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn2_done, Turn3_done)"
+"Response(Turn2_done, Turn4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn2_done, Turn4_done)"
+"Response(Turn3_done, Forward4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn3_done, Forward4_done)"
+"Response(Turn3_done, StopRobot_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn3_done, StopRobot_done)"
+"Response(Turn3_done, Turn4_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn3_done, Turn4_done)"
+"Response(Turn4_done, StopRobot_done)",Response,1.0,1.0,1,program,"AlternateResponse(Turn4_done, StopRobot_done)"
+"AlternateResponse(Forward1_done, Forward2_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward1_done, Forward3_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward1_done, Forward4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward1_done, StopRobot_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward1_done, Turn1_done)",AlternateResponse,1.0,1.0,1,program,"ChainResponse(Forward1_done, Turn1_done)"
+"AlternateResponse(Forward1_done, Turn2_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward1_done, Turn3_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward1_done, Turn4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward2_done, Forward3_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward2_done, Forward4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward2_done, StopRobot_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward2_done, Turn2_done)",AlternateResponse,1.0,1.0,1,program,"ChainResponse(Forward2_done, Turn2_done)"
+"AlternateResponse(Forward2_done, Turn3_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward2_done, Turn4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward3_done, Forward4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward3_done, StopRobot_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward3_done, Turn3_done)",AlternateResponse,1.0,1.0,1,program,"ChainResponse(Forward3_done, Turn3_done)"
+"AlternateResponse(Forward3_done, Turn4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward4_done, StopRobot_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Forward4_done, Turn4_done)",AlternateResponse,1.0,1.0,1,program,"ChainResponse(Forward4_done, Turn4_done)"
+"AlternateResponse(LogStart_done, Forward1_done)",AlternateResponse,1.0,1.0,1,program,"ChainResponse(LogStart_done, Forward1_done)"
+"AlternateResponse(LogStart_done, Forward2_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(LogStart_done, Forward3_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(LogStart_done, Forward4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(LogStart_done, StopRobot_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(LogStart_done, Turn1_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(LogStart_done, Turn2_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(LogStart_done, Turn3_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(LogStart_done, Turn4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn1_done, Forward2_done)",AlternateResponse,1.0,1.0,1,program,"ChainResponse(Turn1_done, Forward2_done)"
+"AlternateResponse(Turn1_done, Forward3_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn1_done, Forward4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn1_done, StopRobot_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn1_done, Turn2_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn1_done, Turn3_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn1_done, Turn4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn2_done, Forward3_done)",AlternateResponse,1.0,1.0,1,program,"ChainResponse(Turn2_done, Forward3_done)"
+"AlternateResponse(Turn2_done, Forward4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn2_done, StopRobot_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn2_done, Turn3_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn2_done, Turn4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn3_done, Forward4_done)",AlternateResponse,1.0,1.0,1,program,"ChainResponse(Turn3_done, Forward4_done)"
+"AlternateResponse(Turn3_done, StopRobot_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn3_done, Turn4_done)",AlternateResponse,1.0,1.0,1,program,
+"AlternateResponse(Turn4_done, StopRobot_done)",AlternateResponse,1.0,1.0,1,program,"ChainResponse(Turn4_done, StopRobot_done)"
+"ChainResponse(Forward1_done, Turn1_done)",ChainResponse,1.0,1.0,1,program,
+"ChainResponse(Forward2_done, Turn2_done)",ChainResponse,1.0,1.0,1,program,
+"ChainResponse(Forward3_done, Turn3_done)",ChainResponse,1.0,1.0,1,program,
+"ChainResponse(Forward4_done, Turn4_done)",ChainResponse,1.0,1.0,1,program,
+"ChainResponse(LogStart_done, Forward1_done)",ChainResponse,1.0,1.0,1,program,
+"ChainResponse(Turn1_done, Forward2_done)",ChainResponse,1.0,1.0,1,program,
+"ChainResponse(Turn2_done, Forward3_done)",ChainResponse,1.0,1.0,1,program,
+"ChainResponse(Turn3_done, Forward4_done)",ChainResponse,1.0,1.0,1,program,
+"ChainResponse(Turn4_done, StopRobot_done)",ChainResponse,1.0,1.0,1,program,
+"Precedence(Forward1_done, Forward2_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward1_done, Forward2_done)"
+"Precedence(Forward1_done, Forward3_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward1_done, Forward3_done)"
+"Precedence(Forward1_done, Forward4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward1_done, Forward4_done)"
+"Precedence(Forward1_done, StopRobot_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward1_done, StopRobot_done)"
+"Precedence(Forward1_done, Turn1_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward1_done, Turn1_done)"
+"Precedence(Forward1_done, Turn2_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward1_done, Turn2_done)"
+"Precedence(Forward1_done, Turn3_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward1_done, Turn3_done)"
+"Precedence(Forward1_done, Turn4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward1_done, Turn4_done)"
+"Precedence(Forward2_done, Forward3_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward2_done, Forward3_done)"
+"Precedence(Forward2_done, Forward4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward2_done, Forward4_done)"
+"Precedence(Forward2_done, StopRobot_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward2_done, StopRobot_done)"
+"Precedence(Forward2_done, Turn2_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward2_done, Turn2_done)"
+"Precedence(Forward2_done, Turn3_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward2_done, Turn3_done)"
+"Precedence(Forward2_done, Turn4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward2_done, Turn4_done)"
+"Precedence(Forward3_done, Forward4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward3_done, Forward4_done)"
+"Precedence(Forward3_done, StopRobot_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward3_done, StopRobot_done)"
+"Precedence(Forward3_done, Turn3_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward3_done, Turn3_done)"
+"Precedence(Forward3_done, Turn4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward3_done, Turn4_done)"
+"Precedence(Forward4_done, StopRobot_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward4_done, StopRobot_done)"
+"Precedence(Forward4_done, Turn4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Forward4_done, Turn4_done)"
+"Precedence(LogStart_done, Forward1_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(LogStart_done, Forward1_done)"
+"Precedence(LogStart_done, Forward2_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(LogStart_done, Forward2_done)"
+"Precedence(LogStart_done, Forward3_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(LogStart_done, Forward3_done)"
+"Precedence(LogStart_done, Forward4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(LogStart_done, Forward4_done)"
+"Precedence(LogStart_done, StopRobot_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(LogStart_done, StopRobot_done)"
+"Precedence(LogStart_done, Turn1_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(LogStart_done, Turn1_done)"
+"Precedence(LogStart_done, Turn2_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(LogStart_done, Turn2_done)"
+"Precedence(LogStart_done, Turn3_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(LogStart_done, Turn3_done)"
+"Precedence(LogStart_done, Turn4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(LogStart_done, Turn4_done)"
+"Precedence(Turn1_done, Forward2_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn1_done, Forward2_done)"
+"Precedence(Turn1_done, Forward3_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn1_done, Forward3_done)"
+"Precedence(Turn1_done, Forward4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn1_done, Forward4_done)"
+"Precedence(Turn1_done, StopRobot_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn1_done, StopRobot_done)"
+"Precedence(Turn1_done, Turn2_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn1_done, Turn2_done)"
+"Precedence(Turn1_done, Turn3_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn1_done, Turn3_done)"
+"Precedence(Turn1_done, Turn4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn1_done, Turn4_done)"
+"Precedence(Turn2_done, Forward3_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn2_done, Forward3_done)"
+"Precedence(Turn2_done, Forward4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn2_done, Forward4_done)"
+"Precedence(Turn2_done, StopRobot_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn2_done, StopRobot_done)"
+"Precedence(Turn2_done, Turn3_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn2_done, Turn3_done)"
+"Precedence(Turn2_done, Turn4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn2_done, Turn4_done)"
+"Precedence(Turn3_done, Forward4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn3_done, Forward4_done)"
+"Precedence(Turn3_done, StopRobot_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn3_done, StopRobot_done)"
+"Precedence(Turn3_done, Turn4_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn3_done, Turn4_done)"
+"Precedence(Turn4_done, StopRobot_done)",Precedence,1.0,1.0,1,program,"AlternatePrecedence(Turn4_done, StopRobot_done)"
+"AlternatePrecedence(Forward1_done, Forward2_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward1_done, Forward3_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward1_done, Forward4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward1_done, StopRobot_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward1_done, Turn1_done)",AlternatePrecedence,1.0,1.0,1,program,"ChainPrecedence(Forward1_done, Turn1_done)"
+"AlternatePrecedence(Forward1_done, Turn2_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward1_done, Turn3_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward1_done, Turn4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward2_done, Forward3_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward2_done, Forward4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward2_done, StopRobot_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward2_done, Turn2_done)",AlternatePrecedence,1.0,1.0,1,program,"ChainPrecedence(Forward2_done, Turn2_done)"
+"AlternatePrecedence(Forward2_done, Turn3_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward2_done, Turn4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward3_done, Forward4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward3_done, StopRobot_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward3_done, Turn3_done)",AlternatePrecedence,1.0,1.0,1,program,"ChainPrecedence(Forward3_done, Turn3_done)"
+"AlternatePrecedence(Forward3_done, Turn4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward4_done, StopRobot_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Forward4_done, Turn4_done)",AlternatePrecedence,1.0,1.0,1,program,"ChainPrecedence(Forward4_done, Turn4_done)"
+"AlternatePrecedence(LogStart_done, Forward1_done)",AlternatePrecedence,1.0,1.0,1,program,"ChainPrecedence(LogStart_done, Forward1_done)"
+"AlternatePrecedence(LogStart_done, Forward2_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(LogStart_done, Forward3_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(LogStart_done, Forward4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(LogStart_done, StopRobot_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(LogStart_done, Turn1_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(LogStart_done, Turn2_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(LogStart_done, Turn3_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(LogStart_done, Turn4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn1_done, Forward2_done)",AlternatePrecedence,1.0,1.0,1,program,"ChainPrecedence(Turn1_done, Forward2_done)"
+"AlternatePrecedence(Turn1_done, Forward3_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn1_done, Forward4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn1_done, StopRobot_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn1_done, Turn2_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn1_done, Turn3_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn1_done, Turn4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn2_done, Forward3_done)",AlternatePrecedence,1.0,1.0,1,program,"ChainPrecedence(Turn2_done, Forward3_done)"
+"AlternatePrecedence(Turn2_done, Forward4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn2_done, StopRobot_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn2_done, Turn3_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn2_done, Turn4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn3_done, Forward4_done)",AlternatePrecedence,1.0,1.0,1,program,"ChainPrecedence(Turn3_done, Forward4_done)"
+"AlternatePrecedence(Turn3_done, StopRobot_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn3_done, Turn4_done)",AlternatePrecedence,1.0,1.0,1,program,
+"AlternatePrecedence(Turn4_done, StopRobot_done)",AlternatePrecedence,1.0,1.0,1,program,"ChainPrecedence(Turn4_done, StopRobot_done)"
+"ChainPrecedence(Forward1_done, Turn1_done)",ChainPrecedence,1.0,1.0,1,program,
+"ChainPrecedence(Forward2_done, Turn2_done)",ChainPrecedence,1.0,1.0,1,program,
+"ChainPrecedence(Forward3_done, Turn3_done)",ChainPrecedence,1.0,1.0,1,program,
+"ChainPrecedence(Forward4_done, Turn4_done)",ChainPrecedence,1.0,1.0,1,program,
+"ChainPrecedence(LogStart_done, Forward1_done)",ChainPrecedence,1.0,1.0,1,program,
+"ChainPrecedence(Turn1_done, Forward2_done)",ChainPrecedence,1.0,1.0,1,program,
+"ChainPrecedence(Turn2_done, Forward3_done)",ChainPrecedence,1.0,1.0,1,program,
+"ChainPrecedence(Turn3_done, Forward4_done)",ChainPrecedence,1.0,1.0,1,program,
+"ChainPrecedence(Turn4_done, StopRobot_done)",ChainPrecedence,1.0,1.0,1,program,
+"NotResponse(Forward1_done, LogStart_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward2_done, Forward1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward2_done, LogStart_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward2_done, Turn1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward3_done, Forward1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward3_done, Forward2_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward3_done, LogStart_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward3_done, Turn1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward3_done, Turn2_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward4_done, Forward1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward4_done, Forward2_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward4_done, Forward3_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward4_done, LogStart_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward4_done, Turn1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward4_done, Turn2_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Forward4_done, Turn3_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(StopRobot_done, Forward1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(StopRobot_done, Forward2_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(StopRobot_done, Forward3_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(StopRobot_done, Forward4_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(StopRobot_done, LogStart_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(StopRobot_done, Turn1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(StopRobot_done, Turn2_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(StopRobot_done, Turn3_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(StopRobot_done, Turn4_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn1_done, Forward1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn1_done, LogStart_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn2_done, Forward1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn2_done, Forward2_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn2_done, LogStart_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn2_done, Turn1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn3_done, Forward1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn3_done, Forward2_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn3_done, Forward3_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn3_done, LogStart_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn3_done, Turn1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn3_done, Turn2_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn4_done, Forward1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn4_done, Forward2_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn4_done, Forward3_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn4_done, Forward4_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn4_done, LogStart_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn4_done, Turn1_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn4_done, Turn2_done)",NotResponse,1.0,1.0,1,program,
+"NotResponse(Turn4_done, Turn3_done)",NotResponse,1.0,1.0,1,program,

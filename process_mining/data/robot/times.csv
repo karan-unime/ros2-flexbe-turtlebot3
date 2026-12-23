@@ -1,0 +1,47 @@
+autonomy,state,time,runs,mean_s,sd_s,min_s,max_s
+high,LogStart,active,10,0.001,0.000,0.000,0.001
+high,LogStart,waiting,10,0.000,0.000,0.000,0.000
+high,Forward1,active,10,3.976,0.047,3.917,4.065
+high,Forward1,waiting,10,0.000,0.000,0.000,0.000
+high,Turn1,active,10,7.129,0.023,7.092,7.154
+high,Turn1,waiting,10,0.000,0.000,0.000,0.000
+high,Forward2,active,10,3.969,0.040,3.927,4.067
+high,Forward2,waiting,10,0.000,0.000,0.000,0.000
+high,Turn2,active,10,7.129,0.037,7.071,7.177
+high,Turn2,waiting,10,0.000,0.000,0.000,0.000
+high,Forward3,active,10,3.957,0.027,3.915,3.984
+high,Forward3,waiting,10,0.000,0.000,0.000,0.000
+high,Turn3,active,10,7.131,0.022,7.094,7.163
+high,Turn3,waiting,10,0.000,0.000,0.000,0.000
+high,Forward4,active,10,3.953,0.021,3.926,3.982
+high,Forward4,waiting,10,0.000,0.000,0.000,0.000
+high,Turn4,active,10,7.115,0.027,7.070,7.150
+high,Turn4,waiting,10,0.000,0.000,0.000,0.000
+high,StopRobot,active,10,0.002,0.002,0.001,0.007
+high,StopRobot,waiting,10,0.000,0.000,0.000,0.000
+high,whole run,active,10,44.361,0.138,44.145,44.601
+high,whole run,waiting,10,0.000,0.000,0.000,0.000
+high,whole run,total,10,44.376,0.140,44.154,44.614
+low,LogStart,active,10,0.001,0.001,0.000,0.004
+low,LogStart,waiting,10,0.000,0.000,0.000,0.000
+low,Forward1,active,10,3.955,0.022,3.923,3.979
+low,Forward1,waiting,10,5.580,0.039,5.516,5.643
+low,Turn1,active,10,7.134,0.026,7.080,7.174
+low,Turn1,waiting,10,0.000,0.000,0.000,0.000
+low,Forward2,active,10,3.964,0.024,3.925,3.990
+low,Forward2,waiting,10,5.591,0.023,5.553,5.620
+low,Turn2,active,10,7.134,0.033,7.085,7.177
+low,Turn2,waiting,10,0.000,0.000,0.000,0.000
+low,Forward3,active,10,3.963,0.021,3.925,3.988
+low,Forward3,waiting,10,5.585,0.035,5.516,5.626
+low,Turn3,active,10,7.132,0.023,7.078,7.155
+low,Turn3,waiting,10,0.000,0.000,0.000,0.000
+low,Forward4,active,10,3.991,0.049,3.927,4.071
+low,Forward4,waiting,10,5.578,0.034,5.514,5.620
+low,Turn4,active,10,7.126,0.031,7.073,7.168
+low,Turn4,waiting,10,0.000,0.000,0.000,0.000
+low,StopRobot,active,10,0.002,0.002,0.001,0.005
+low,StopRobot,waiting,10,0.000,0.000,0.000,0.000
+low,whole run,active,10,44.403,0.075,44.316,44.514
+low,whole run,waiting,10,22.335,0.078,22.240,22.463
+low,whole run,total,10,66.747,0.113,66.583,66.943
