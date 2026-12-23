@@ -3,10 +3,8 @@
 
 from flexbe_core import Autonomy
 from flexbe_core import Behavior
-from flexbe_core import ConcurrencyContainer
-from flexbe_core import Logger
 from flexbe_core import OperatableStateMachine
-from flexbe_core import PriorityContainer
+from flexbe_core import initialize_flexbe_core
 from flexbe_behaviors.move_forward_state import MoveForwardState
 from flexbe_behaviors.turn_left_state import TurnLeftState
 from flexbe_behaviors.stop_robot_state import StopRobotState
@@ -19,14 +17,7 @@ class SquarePatrolBehaviorSM(Behavior):
         super().__init__()
         self.name = 'SquarePatrol'
 
-        OperatableStateMachine.initialize_ros(node)
-        ConcurrencyContainer.initialize_ros(node)
-        PriorityContainer.initialize_ros(node)
-        Logger.initialize(node)
-        MoveForwardState.initialize_ros(node)
-        TurnLeftState.initialize_ros(node)
-        StopRobotState.initialize_ros(node)
-        LogMessageState.initialize_ros(node)
+        initialize_flexbe_core(node)
 
     def create(self):
 
@@ -73,7 +64,7 @@ class SquarePatrolBehaviorSM(Behavior):
                 'Forward3',
                 MoveForwardState(speed=0.2, duration=3.0),
                 transitions={'done': 'Turn3'},
-                autonomy={'done': Autonomy.Off}
+                autonomy={'done': Autonomy.Low}
             )
 
             OperatableStateMachine.add(
@@ -86,15 +77,8 @@ class SquarePatrolBehaviorSM(Behavior):
             OperatableStateMachine.add(
                 'Forward4',
                 MoveForwardState(speed=0.2, duration=3.0),
-                transitions={'done': 'Turn4'},
-                autonomy={'done': Autonomy.Low}
-            )
-
-            OperatableStateMachine.add(
-                'Turn4',
-                TurnLeftState(duration=3.14),
                 transitions={'done': 'StopRobot'},
-                autonomy={'done': Autonomy.Off}
+                autonomy={'done': Autonomy.Low}
             )
 
             OperatableStateMachine.add(

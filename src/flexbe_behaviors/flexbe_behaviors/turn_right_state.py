@@ -1,56 +1,74 @@
 #!/usr/bin/env python3
-"""TurnRightState: rotate TurtleBot3 right for a set duration."""
 
-from rclpy.duration import Duration
-from geometry_msgs.msg import Twist
 from flexbe_core import EventState, Logger
+from flexbe_core.proxy import ProxyPublisher
+from geometry_msgs.msg import Twist
 
 
 class TurnRightState(EventState):
     """
-    Turns TurtleBot3 right (negative angular.z) using ROS clock.
+    Turns TurtleBot3 right.
 
     -- duration  float  Seconds to turn
 
-    <= done      Finished turning
+    <= done
     """
 
     def __init__(self, duration=3.0):
-        super().__init__(outcomes=['done'])
-
-        self._target_duration = Duration(seconds=duration)
-        self._cmd_pub = None
-        self._enter_time = None
-        self._return = None
-
-    def on_start(self):
-        self._cmd_pub = self._node.create_publisher(Twist, '/cmd_vel', 10)
-
-    def on_enter(self, userdata):
-        self._enter_time = self._node.get_clock().now()
-        self._return = None
-        Logger.loginfo(
-            f'TurnRight: {self._target_duration.nanoseconds / 1e9:.1f}s'
+        super(TurnRightState, self).__init__(
+            outcomes=['done']
         )
 
+        self._duration = duration
+        self._start_time = None
+        self._pause_time = None
+        self._finished = False
+
+        self._pub = ProxyPublisher({
+            '/cmd_vel': Twist
+        })
+
+    def on_enter(self, userdata):
+
+        Logger.loginfo(
+            f'TurnRight: {self._duration}s'
+        )
+
+        self._start_time = self._node.get_clock().now()
+        self._finished = False
+
     def execute(self, userdata):
-        if self._return is not None:
-            return self._return
+
+        elapsed = self._node.get_clock().now() - self._start_time
+
+        if self._finished or elapsed.nanoseconds * 1e-9 >= self._duration:
+            # Stop now: on_exit only runs once the operator has approved the transition.
+            if not self._finished:
+                self._pub.publish('/cmd_vel', Twist())
+                self._finished = True
+            return 'done'
 
         msg = Twist()
         msg.angular.z = -0.5
-        self._cmd_pub.publish(msg)
 
-        elapsed = self._node.get_clock().now() - self._enter_time
-        if elapsed >= self._target_duration:
-            self._return = 'done'
-            return 'done'
+        self._pub.publish('/cmd_vel', msg)
 
         return None
 
     def on_exit(self, userdata):
-        self._cmd_pub.publish(Twist())
+
+        self._pub.publish('/cmd_vel', Twist())
 
     def on_stop(self):
-        if self._cmd_pub is not None:
-            self._cmd_pub.publish(Twist())
+
+        self._pub.publish('/cmd_vel', Twist())
+
+    def on_pause(self):
+
+        self._pub.publish('/cmd_vel', Twist())
+        self._pause_time = self._node.get_clock().now()
+
+    def on_resume(self, userdata):
+
+        # Do not count the paused time as driving time.
+        self._start_time += self._node.get_clock().now() - self._pause_time

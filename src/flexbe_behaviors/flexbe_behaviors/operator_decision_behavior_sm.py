@@ -3,10 +3,8 @@
 
 from flexbe_core import Autonomy
 from flexbe_core import Behavior
-from flexbe_core import ConcurrencyContainer
-from flexbe_core import Logger
 from flexbe_core import OperatableStateMachine
-from flexbe_core import PriorityContainer
+from flexbe_core import initialize_flexbe_core
 from flexbe_behaviors.move_forward_state import MoveForwardState
 from flexbe_behaviors.turn_left_state import TurnLeftState
 from flexbe_behaviors.turn_right_state import TurnRightState
@@ -19,14 +17,7 @@ class OperatorDecisionBehaviorSM(Behavior):
         super().__init__()
         self.name = 'OperatorDecision'
 
-        OperatableStateMachine.initialize_ros(node)
-        ConcurrencyContainer.initialize_ros(node)
-        PriorityContainer.initialize_ros(node)
-        Logger.initialize(node)
-        MoveForwardState.initialize_ros(node)
-        TurnLeftState.initialize_ros(node)
-        TurnRightState.initialize_ros(node)
-        StopRobotState.initialize_ros(node)
+        initialize_flexbe_core(node)
 
     def create(self):
 
