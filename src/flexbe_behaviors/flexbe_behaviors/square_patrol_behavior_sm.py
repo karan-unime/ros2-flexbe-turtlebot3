@@ -41,7 +41,7 @@ class SquarePatrolBehaviorSM(Behavior):
 
             OperatableStateMachine.add(
                 'Turn1',
-                TurnLeftState(duration=3.14),
+                TurnLeftState(angle=90.0),
                 transitions={'done': 'Forward2'},
                 autonomy={'done': Autonomy.Off}
             )
@@ -55,7 +55,7 @@ class SquarePatrolBehaviorSM(Behavior):
 
             OperatableStateMachine.add(
                 'Turn2',
-                TurnLeftState(duration=3.14),
+                TurnLeftState(angle=90.0),
                 transitions={'done': 'Forward3'},
                 autonomy={'done': Autonomy.Off}
             )
@@ -69,7 +69,7 @@ class SquarePatrolBehaviorSM(Behavior):
 
             OperatableStateMachine.add(
                 'Turn3',
-                TurnLeftState(duration=3.14),
+                TurnLeftState(angle=90.0),
                 transitions={'done': 'Forward4'},
                 autonomy={'done': Autonomy.Off}
             )
@@ -77,8 +77,15 @@ class SquarePatrolBehaviorSM(Behavior):
             OperatableStateMachine.add(
                 'Forward4',
                 MoveForwardState(speed=0.2, duration=3.0),
-                transitions={'done': 'StopRobot'},
+                transitions={'done': 'Turn4'},
                 autonomy={'done': Autonomy.Low}
+            )
+
+            OperatableStateMachine.add(
+                'Turn4',
+                TurnLeftState(angle=90.0),
+                transitions={'done': 'StopRobot'},
+                autonomy={'done': Autonomy.Off}
             )
 
             OperatableStateMachine.add(

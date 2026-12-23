@@ -42,14 +42,14 @@ class TB3DirectBehaviorSM(Behavior):
 
             OperatableStateMachine.add(
                 'TurnLeft',
-                TurnLeftState(duration=2.0),
+                TurnLeftState(angle=90.0),
                 transitions={'done': 'TurnRight'},
                 autonomy={'done': Autonomy.Off}
             )
 
             OperatableStateMachine.add(
                 'TurnRight',
-                TurnRightState(duration=2.0),
+                TurnRightState(angle=90.0),
                 transitions={'done': 'StopRobot'},
                 autonomy={'done': Autonomy.Off}
             )
